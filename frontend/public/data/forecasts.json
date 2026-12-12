@@ -3,7 +3,7 @@
     "pipeline": "aircare_timesfm_forecasting",
     "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
     "model_version": "2.5-200m-pytorch",
-    "generated_at": "2026-12-11T21:45:56.342666Z",
+    "generated_at": "2026-12-12T20:27:57.904499Z",
     "supported_cities": [
       "Delhi",
       "Mumbai",
@@ -27,435 +27,429 @@
   "forecasts": {
     "Delhi": {
       "city": "Delhi",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:37.251448Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:48.041925Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 296,
-      "latest_observed_category": "Poor",
+      "latest_observed_aqi": 90,
+      "latest_observed_category": "Satisfactory",
       "latest_observed_pollutants": {
-        "pm2_5": 118.7,
-        "pm10": 127.6,
-        "no2": 41.4,
-        "so2": 63.2,
-        "co": 1.36,
-        "o3": 122.0
+        "pm2_5": 53.9,
+        "pm10": 58.0,
+        "no2": 43.9,
+        "so2": 33.1,
+        "co": 1.04,
+        "o3": 43.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            113.47,
-            110.93,
-            110.76,
-            113.15,
-            116.45,
-            117.28,
-            119.99
+            68.03,
+            73.7,
+            75.44,
+            77.12,
+            78.83,
+            80.5,
+            81.28
           ],
           "q10": [
-            67.36,
-            57.3,
-            51.3,
-            53.42,
-            54.11,
-            56.03,
-            59.17
+            31.3,
+            32.23,
+            29.66,
+            28.21,
+            26.39,
+            26.67,
+            25.77
           ],
           "q90": [
-            163.91,
-            170.23,
-            174.8,
-            180.37,
-            185.5,
-            186.48,
-            190.48
+            121.38,
+            134.36,
+            142.27,
+            146.48,
+            152.69,
+            155.99,
+            158.96
           ]
         },
         "pm10": {
           "point": [
-            122.09,
-            117.18,
-            118.89,
-            120.51,
-            123.12,
-            123.95,
-            127.49
+            74.1,
+            80.4,
+            85.8,
+            88.11,
+            89.91,
+            91.8,
+            93.67
           ],
           "q10": [
-            79.78,
-            68.87,
-            64.81,
-            64.68,
-            64.25,
-            66.27,
-            69.85
+            44.67,
+            45.97,
+            46.27,
+            45.72,
+            43.33,
+            43.43,
+            43.41
           ],
           "q90": [
-            171.77,
-            174.96,
-            180.47,
-            185.25,
-            188.58,
-            189.59,
-            192.88
+            122.6,
+            137.08,
+            149.02,
+            155.17,
+            160.77,
+            164.58,
+            168.22
           ]
         },
         "no2": {
           "point": [
-            38.61,
-            38.72,
-            37.58,
-            42.42,
-            41.66,
-            41.49,
-            42.26
+            41.25,
+            40.65,
+            41.38,
+            40.7,
+            41.11,
+            41.23,
+            40.85
           ],
           "q10": [
-            17.67,
-            16.78,
-            14.78,
-            17.61,
-            15.99,
-            16.83,
-            16.67
+            20.63,
+            19.26,
+            18.84,
+            17.76,
+            17.75,
+            17.54,
+            16.83
           ],
           "q90": [
-            69.27,
-            72.01,
-            71.9,
-            78.26,
-            78.83,
-            78.07,
-            79.92
+            71.53,
+            73.03,
+            75.22,
+            74.7,
+            76.18,
+            76.24,
+            76.86
           ]
         },
         "so2": {
           "point": [
-            53.22,
-            49.85,
-            47.62,
-            47.42,
-            46.77,
-            47.62,
-            50.01
+            39.67,
+            39.46,
+            39.85,
+            40.0,
+            40.61,
+            41.53,
+            41.45
           ],
           "q10": [
-            28.91,
-            23.31,
-            19.71,
-            19.2,
-            18.23,
-            19.21,
-            20.6
+            20.47,
+            18.82,
+            17.79,
+            17.2,
+            16.95,
+            17.3,
+            16.76
           ],
           "q90": [
-            79.82,
-            79.47,
-            79.03,
-            79.44,
-            79.93,
-            80.78,
-            84.11
+            64.53,
+            66.84,
+            69.33,
+            69.96,
+            72.17,
+            73.47,
+            74.33
           ]
         },
         "co": {
           "point": [
-            1.28,
-            1.28,
-            1.27,
-            1.3,
-            1.28,
-            1.24,
-            1.25
+            1.08,
+            1.1,
+            1.11,
+            1.12,
+            1.15,
+            1.14,
+            1.14
           ],
           "q10": [
-            0.76,
+            0.75,
             0.72,
-            0.68,
-            0.67,
-            0.62,
-            0.63,
-            0.63
+            0.71,
+            0.7,
+            0.7,
+            0.7,
+            0.7
           ],
           "q90": [
-            2.32,
-            2.44,
-            2.49,
-            2.57,
-            2.58,
-            2.52,
-            2.53
+            1.87,
+            1.99,
+            2.07,
+            2.11,
+            2.19,
+            2.2,
+            2.22
           ]
         },
         "o3": {
           "point": [
-            83.12,
-            73.03,
-            68.25,
-            68.75,
-            68.71,
-            66.73,
-            65.72
+            56.59,
+            56.75,
+            57.31,
+            57.72,
+            57.53,
+            56.8,
+            56.92
           ],
           "q10": [
-            35.94,
-            26.28,
-            22.15,
-            23.21,
-            23.15,
-            21.55,
-            20.24
+            21.4,
+            20.81,
+            20.59,
+            20.8,
+            20.08,
+            19.44,
+            18.96
           ],
           "q90": [
-            137.19,
-            128.78,
-            124.16,
-            124.14,
-            124.8,
-            122.44,
-            121.64
+            96.38,
+            98.19,
+            99.57,
+            99.92,
+            100.06,
+            99.53,
+            100.07
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 278,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-13",
+          "predicted_aqi": 127,
+          "predicted_category": "Moderate",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            184,
-            355
+            65,
+            266
           ],
-          "change_from_latest": -18,
-          "direct_aqi_prediction": 274,
+          "change_from_latest": 37,
+          "direct_aqi_prediction": 162,
           "predicted_pollutants": {
-            "pm2_5": 113.47,
-            "pm10": 122.09,
-            "no2": 38.61,
-            "so2": 53.22,
-            "co": 1.28,
-            "o3": 83.12
+            "pm2_5": 68.03,
+            "pm10": 74.1,
+            "no2": 41.25,
+            "so2": 39.67,
+            "co": 1.08,
+            "o3": 56.59
           },
           "cpcb_sub_indices": {
-            "pm2_5": 278,
-            "pm10": 115,
-            "no2": 48,
-            "so2": 67,
-            "co": 64,
-            "o3": 83
+            "pm2_5": 127,
+            "pm10": 74,
+            "no2": 52,
+            "so2": 50,
+            "co": 54,
+            "o3": 57
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 270,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-14",
+          "predicted_aqi": 146,
+          "predicted_category": "Moderate",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            169,
-            363
+            86,
+            307
           ],
-          "change_from_latest": -26,
-          "direct_aqi_prediction": 270,
+          "change_from_latest": 56,
+          "direct_aqi_prediction": 195,
           "predicted_pollutants": {
-            "pm2_5": 110.93,
-            "pm10": 117.18,
-            "no2": 38.72,
-            "so2": 49.85,
-            "co": 1.28,
-            "o3": 73.03
+            "pm2_5": 73.7,
+            "pm10": 80.4,
+            "no2": 40.65,
+            "so2": 39.46,
+            "co": 1.1,
+            "o3": 56.75
           },
           "cpcb_sub_indices": {
-            "pm2_5": 270,
-            "pm10": 111,
-            "no2": 48,
-            "so2": 62,
-            "co": 64,
-            "o3": 73
+            "pm2_5": 146,
+            "pm10": 80,
+            "no2": 51,
+            "so2": 49,
+            "co": 55,
+            "o3": 57
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 269,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-15",
+          "predicted_aqi": 151,
+          "predicted_category": "Moderate",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            158,
-            367
+            87,
+            320
           ],
-          "change_from_latest": -27,
-          "direct_aqi_prediction": 266,
+          "change_from_latest": 61,
+          "direct_aqi_prediction": 202,
           "predicted_pollutants": {
-            "pm2_5": 110.76,
-            "pm10": 118.89,
-            "no2": 37.58,
-            "so2": 47.62,
-            "co": 1.27,
-            "o3": 68.25
+            "pm2_5": 75.44,
+            "pm10": 85.8,
+            "no2": 41.38,
+            "so2": 39.85,
+            "co": 1.11,
+            "o3": 57.31
           },
           "cpcb_sub_indices": {
-            "pm2_5": 269,
-            "pm10": 113,
-            "no2": 47,
-            "so2": 60,
-            "co": 64,
-            "o3": 68
+            "pm2_5": 151,
+            "pm10": 86,
+            "no2": 52,
+            "so2": 50,
+            "co": 56,
+            "o3": 57
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 277,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-16",
+          "predicted_aqi": 157,
+          "predicted_category": "Moderate",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            155,
-            370
+            87,
+            327
           ],
-          "change_from_latest": -19,
-          "direct_aqi_prediction": 264,
+          "change_from_latest": 67,
+          "direct_aqi_prediction": 208,
           "predicted_pollutants": {
-            "pm2_5": 113.15,
-            "pm10": 120.51,
-            "no2": 42.42,
-            "so2": 47.42,
-            "co": 1.3,
-            "o3": 68.75
+            "pm2_5": 77.12,
+            "pm10": 88.11,
+            "no2": 40.7,
+            "so2": 40.0,
+            "co": 1.12,
+            "o3": 57.72
           },
           "cpcb_sub_indices": {
-            "pm2_5": 277,
-            "pm10": 114,
-            "no2": 53,
-            "so2": 59,
-            "co": 65,
-            "o3": 69
+            "pm2_5": 157,
+            "pm10": 88,
+            "no2": 51,
+            "so2": 50,
+            "co": 56,
+            "o3": 58
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 288,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-17",
+          "predicted_aqi": 163,
+          "predicted_category": "Moderate",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            146,
-            367
+            84,
+            330
           ],
-          "change_from_latest": -8,
-          "direct_aqi_prediction": 257,
+          "change_from_latest": 73,
+          "direct_aqi_prediction": 209,
           "predicted_pollutants": {
-            "pm2_5": 116.45,
-            "pm10": 123.12,
-            "no2": 41.66,
-            "so2": 46.77,
-            "co": 1.28,
-            "o3": 68.71
+            "pm2_5": 78.83,
+            "pm10": 89.91,
+            "no2": 41.11,
+            "so2": 40.61,
+            "co": 1.15,
+            "o3": 57.53
           },
           "cpcb_sub_indices": {
-            "pm2_5": 288,
-            "pm10": 115,
-            "no2": 52,
-            "so2": 58,
-            "co": 64,
-            "o3": 69
+            "pm2_5": 163,
+            "pm10": 90,
+            "no2": 51,
+            "so2": 51,
+            "co": 57,
+            "o3": 58
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 291,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-18",
+          "predicted_aqi": 168,
+          "predicted_category": "Moderate",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            142,
-            362
+            87,
+            333
           ],
-          "change_from_latest": -5,
-          "direct_aqi_prediction": 252,
+          "change_from_latest": 78,
+          "direct_aqi_prediction": 213,
           "predicted_pollutants": {
-            "pm2_5": 117.28,
-            "pm10": 123.95,
-            "no2": 41.49,
-            "so2": 47.62,
-            "co": 1.24,
-            "o3": 66.73
+            "pm2_5": 80.5,
+            "pm10": 91.8,
+            "no2": 41.23,
+            "so2": 41.53,
+            "co": 1.14,
+            "o3": 56.8
           },
           "cpcb_sub_indices": {
-            "pm2_5": 291,
-            "pm10": 116,
+            "pm2_5": 168,
+            "pm10": 92,
             "no2": 52,
-            "so2": 60,
-            "co": 62,
-            "o3": 67
+            "so2": 52,
+            "co": 57,
+            "o3": 57
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 300,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-19",
+          "predicted_aqi": 171,
+          "predicted_category": "Moderate",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            144,
-            366
+            94,
+            342
           ],
-          "change_from_latest": 4,
-          "direct_aqi_prediction": 255,
+          "change_from_latest": 81,
+          "direct_aqi_prediction": 221,
           "predicted_pollutants": {
-            "pm2_5": 119.99,
-            "pm10": 127.49,
-            "no2": 42.26,
-            "so2": 50.01,
-            "co": 1.25,
-            "o3": 65.72
+            "pm2_5": 81.28,
+            "pm10": 93.67,
+            "no2": 40.85,
+            "so2": 41.45,
+            "co": 1.14,
+            "o3": 56.92
           },
           "cpcb_sub_indices": {
-            "pm2_5": 300,
-            "pm10": 118,
-            "no2": 53,
-            "so2": 63,
-            "co": 62,
-            "o3": 66
+            "pm2_5": 171,
+            "pm10": 94,
+            "no2": 51,
+            "so2": 52,
+            "co": 57,
+            "o3": 57
           },
           "is_cpcb_compliant": true
         }
       ],
       "insights": {
-        "trend_direction": "Modest Improvement Expected",
-        "trend_sentiment": "positive",
+        "trend_direction": "Noticeable Increase in AQI",
+        "trend_sentiment": "negative",
         "predicted_dominant_pollutant": "PM2.5",
         "highest_predicted_day": {
-          "date": "2026-12-18",
-          "aqi": 300,
-          "category": "Poor"
+          "date": "2026-12-19",
+          "aqi": 171,
+          "category": "Moderate"
         },
         "lowest_predicted_day": {
-          "date": "2026-12-14",
-          "aqi": 269,
-          "category": "Poor"
+          "date": "2026-12-13",
+          "aqi": 127,
+          "category": "Moderate"
         },
         "largest_pollutant_shift": {
-          "pollutant": "O3",
-          "magnitude": 38.88
+          "pollutant": "PM10",
+          "magnitude": 16.1
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 368,
-          "category": "Very Poor",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 325,
@@ -530,8 +524,14 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 296,
+          "aqi": 238,
           "category": "Poor",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 90,
+          "category": "Satisfactory",
           "is_forecast": false
         }
       ],
@@ -543,405 +543,405 @@
     },
     "Mumbai": {
       "city": "Mumbai",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:39.830099Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:49.766680Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 104,
-      "latest_observed_category": "Moderate",
+      "latest_observed_aqi": 72,
+      "latest_observed_category": "Satisfactory",
       "latest_observed_pollutants": {
-        "pm2_5": 52.7,
-        "pm10": 64.0,
-        "no2": 17.5,
-        "so2": 36.3,
-        "co": 0.63,
-        "o3": 103.0
+        "pm2_5": 31.3,
+        "pm10": 45.2,
+        "no2": 27.1,
+        "so2": 22.6,
+        "co": 0.55,
+        "o3": 72.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            55.0,
-            55.79,
-            55.73,
-            55.27,
-            55.66,
-            55.1,
-            54.72
+            48.38,
+            51.87,
+            52.44,
+            51.89,
+            52.01,
+            52.64,
+            52.88
           ],
           "q10": [
-            37.66,
-            37.21,
-            36.38,
-            35.55,
-            35.25,
-            34.68,
-            33.96
+            28.87,
+            31.01,
+            31.05,
+            30.49,
+            30.14,
+            30.54,
+            30.5
           ],
           "q90": [
-            79.06,
-            81.85,
-            82.61,
-            82.16,
-            83.22,
-            82.41,
-            82.15
+            72.17,
+            77.56,
+            78.78,
+            78.19,
+            78.45,
+            79.13,
+            79.7
           ]
         },
         "pm10": {
           "point": [
-            61.82,
-            61.79,
-            61.64,
-            61.12,
-            61.2,
-            60.45,
-            60.22
+            56.03,
+            58.16,
+            58.44,
+            58.02,
+            57.91,
+            58.3,
+            58.55
           ],
           "q10": [
-            42.74,
-            41.49,
-            40.59,
-            39.75,
-            39.23,
-            38.48,
-            37.86
+            37.57,
+            38.42,
+            38.29,
+            37.87,
+            37.34,
+            37.5,
+            37.43
           ],
           "q90": [
-            86.53,
-            88.3,
-            88.89,
-            88.21,
-            88.89,
-            87.77,
-            87.68
+            79.81,
+            84.0,
+            84.89,
+            84.32,
+            84.35,
+            84.71,
+            85.24
           ]
         },
         "no2": {
           "point": [
-            24.01,
-            24.37,
-            25.5,
-            26.36,
-            26.43,
-            26.09,
-            25.42
+            24.9,
+            25.99,
+            26.54,
+            26.45,
+            26.2,
+            25.88,
+            25.33
           ],
           "q10": [
-            14.86,
-            14.8,
-            15.37,
-            15.87,
-            15.78,
-            15.53,
-            14.91
+            15.67,
+            16.0,
+            16.14,
+            16.19,
+            15.93,
+            15.62,
+            15.2
           ],
           "q90": [
-            36.43,
-            37.49,
-            39.26,
-            40.53,
-            40.9,
-            40.34,
-            39.73
+            37.35,
+            39.38,
+            40.44,
+            40.11,
+            40.03,
+            39.6,
+            39.05
           ]
         },
         "so2": {
           "point": [
-            31.42,
-            30.46,
-            29.7,
-            29.55,
-            29.58,
-            29.08,
-            28.98
+            27.22,
+            27.31,
+            27.64,
+            27.91,
+            27.75,
+            27.69,
+            27.71
           ],
           "q10": [
-            21.31,
-            20.08,
-            19.12,
-            18.99,
-            18.81,
-            18.38,
-            18.13
+            18.33,
+            18.16,
+            18.21,
+            18.41,
+            18.18,
+            18.1,
+            18.0
           ],
           "q90": [
-            42.99,
-            42.6,
-            42.17,
-            42.19,
-            42.57,
-            42.06,
-            42.12
+            37.96,
+            38.54,
+            39.18,
+            39.44,
+            39.4,
+            39.31,
+            39.44
           ]
         },
         "co": {
           "point": [
-            0.63,
-            0.62,
-            0.63,
-            0.63,
-            0.63,
-            0.63,
-            0.62
+            0.59,
+            0.6,
+            0.61,
+            0.61,
+            0.61,
+            0.6,
+            0.61
           ],
           "q10": [
-            0.46,
-            0.45,
-            0.45,
-            0.45,
+            0.44,
+            0.44,
+            0.44,
             0.44,
             0.43,
+            0.42,
             0.43
           ],
           "q90": [
+            0.78,
+            0.81,
+            0.83,
             0.84,
-            0.85,
-            0.86,
-            0.87,
-            0.87,
-            0.87,
-            0.87
+            0.83,
+            0.83,
+            0.85
           ]
         },
         "o3": {
           "point": [
-            112.66,
-            113.07,
-            112.82,
-            114.39,
-            116.68,
-            115.26,
-            114.17
+            94.54,
+            96.77,
+            97.75,
+            99.6,
+            99.32,
+            97.82,
+            96.87
           ],
           "q10": [
-            65.27,
-            64.68,
-            62.77,
-            62.27,
-            62.85,
-            60.68,
-            57.63
+            50.26,
+            48.87,
+            47.15,
+            46.36,
+            44.45,
+            42.5,
+            39.92
           ],
           "q90": [
-            176.02,
-            180.75,
-            183.31,
-            185.78,
-            189.8,
-            188.04,
-            187.74
+            151.29,
+            160.51,
+            166.06,
+            170.32,
+            172.23,
+            171.8,
+            171.88
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 119,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-13",
+          "predicted_aqi": 95,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            66,
-            220
+            44,
+            183
           ],
-          "change_from_latest": 15,
-          "direct_aqi_prediction": 135,
+          "change_from_latest": 23,
+          "direct_aqi_prediction": 105,
           "predicted_pollutants": {
-            "pm2_5": 55.0,
-            "pm10": 61.82,
-            "no2": 24.01,
-            "so2": 31.42,
-            "co": 0.63,
-            "o3": 112.66
+            "pm2_5": 48.38,
+            "pm10": 56.03,
+            "no2": 24.9,
+            "so2": 27.22,
+            "co": 0.59,
+            "o3": 94.54
           },
           "cpcb_sub_indices": {
-            "pm2_5": 92,
-            "pm10": 62,
-            "no2": 30,
-            "so2": 39,
-            "co": 32,
-            "o3": 119
+            "pm2_5": 81,
+            "pm10": 56,
+            "no2": 31,
+            "so2": 34,
+            "co": 30,
+            "o3": 95
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 119,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-14",
+          "predicted_aqi": 97,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            65,
-            228
+            44,
+            195
           ],
-          "change_from_latest": 15,
-          "direct_aqi_prediction": 137,
+          "change_from_latest": 25,
+          "direct_aqi_prediction": 109,
           "predicted_pollutants": {
-            "pm2_5": 55.79,
-            "pm10": 61.79,
-            "no2": 24.37,
-            "so2": 30.46,
-            "co": 0.62,
-            "o3": 113.07
+            "pm2_5": 51.87,
+            "pm10": 58.16,
+            "no2": 25.99,
+            "so2": 27.31,
+            "co": 0.6,
+            "o3": 96.77
           },
           "cpcb_sub_indices": {
-            "pm2_5": 93,
-            "pm10": 62,
-            "no2": 30,
-            "so2": 38,
-            "co": 31,
-            "o3": 119
+            "pm2_5": 86,
+            "pm10": 58,
+            "no2": 32,
+            "so2": 34,
+            "co": 30,
+            "o3": 97
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 119,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-15",
+          "predicted_aqi": 98,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            65,
-            233
+            41,
+            202
           ],
-          "change_from_latest": 15,
-          "direct_aqi_prediction": 139,
+          "change_from_latest": 26,
+          "direct_aqi_prediction": 111,
           "predicted_pollutants": {
-            "pm2_5": 55.73,
-            "pm10": 61.64,
-            "no2": 25.5,
-            "so2": 29.7,
-            "co": 0.63,
-            "o3": 112.82
+            "pm2_5": 52.44,
+            "pm10": 58.44,
+            "no2": 26.54,
+            "so2": 27.64,
+            "co": 0.61,
+            "o3": 97.75
           },
           "cpcb_sub_indices": {
-            "pm2_5": 93,
-            "pm10": 62,
-            "no2": 32,
-            "so2": 37,
-            "co": 32,
-            "o3": 119
+            "pm2_5": 87,
+            "pm10": 58,
+            "no2": 33,
+            "so2": 35,
+            "co": 30,
+            "o3": 98
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 121,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-16",
+          "predicted_aqi": 100,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            63,
-            233
+            40,
+            206
           ],
-          "change_from_latest": 17,
-          "direct_aqi_prediction": 139,
+          "change_from_latest": 28,
+          "direct_aqi_prediction": 112,
           "predicted_pollutants": {
-            "pm2_5": 55.27,
-            "pm10": 61.12,
-            "no2": 26.36,
-            "so2": 29.55,
-            "co": 0.63,
-            "o3": 114.39
+            "pm2_5": 51.89,
+            "pm10": 58.02,
+            "no2": 26.45,
+            "so2": 27.91,
+            "co": 0.61,
+            "o3": 99.6
           },
           "cpcb_sub_indices": {
-            "pm2_5": 92,
-            "pm10": 61,
+            "pm2_5": 86,
+            "pm10": 58,
             "no2": 33,
-            "so2": 37,
-            "co": 32,
-            "o3": 121
+            "so2": 35,
+            "co": 30,
+            "o3": 100
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 125,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-17",
+          "predicted_aqi": 99,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            62,
-            236
+            38,
+            210
           ],
-          "change_from_latest": 21,
-          "direct_aqi_prediction": 140,
+          "change_from_latest": 27,
+          "direct_aqi_prediction": 113,
           "predicted_pollutants": {
-            "pm2_5": 55.66,
-            "pm10": 61.2,
-            "no2": 26.43,
-            "so2": 29.58,
-            "co": 0.63,
-            "o3": 116.68
+            "pm2_5": 52.01,
+            "pm10": 57.91,
+            "no2": 26.2,
+            "so2": 27.75,
+            "co": 0.61,
+            "o3": 99.32
           },
           "cpcb_sub_indices": {
-            "pm2_5": 93,
-            "pm10": 61,
+            "pm2_5": 87,
+            "pm10": 58,
             "no2": 33,
-            "so2": 37,
-            "co": 32,
-            "o3": 125
+            "so2": 35,
+            "co": 30,
+            "o3": 99
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 122,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-18",
+          "predicted_aqi": 98,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            60,
-            235
+            35,
+            209
           ],
-          "change_from_latest": 18,
-          "direct_aqi_prediction": 139,
+          "change_from_latest": 26,
+          "direct_aqi_prediction": 111,
           "predicted_pollutants": {
-            "pm2_5": 55.1,
-            "pm10": 60.45,
-            "no2": 26.09,
-            "so2": 29.08,
-            "co": 0.63,
-            "o3": 115.26
+            "pm2_5": 52.64,
+            "pm10": 58.3,
+            "no2": 25.88,
+            "so2": 27.69,
+            "co": 0.6,
+            "o3": 97.82
           },
           "cpcb_sub_indices": {
-            "pm2_5": 92,
-            "pm10": 60,
-            "no2": 33,
-            "so2": 36,
-            "co": 32,
-            "o3": 122
+            "pm2_5": 88,
+            "pm10": 58,
+            "no2": 32,
+            "so2": 35,
+            "co": 30,
+            "o3": 98
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 121,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-19",
+          "predicted_aqi": 97,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            55,
-            234
+            31,
+            209
           ],
-          "change_from_latest": 17,
-          "direct_aqi_prediction": 137,
+          "change_from_latest": 25,
+          "direct_aqi_prediction": 109,
           "predicted_pollutants": {
-            "pm2_5": 54.72,
-            "pm10": 60.22,
-            "no2": 25.42,
-            "so2": 28.98,
-            "co": 0.62,
-            "o3": 114.17
+            "pm2_5": 52.88,
+            "pm10": 58.55,
+            "no2": 25.33,
+            "so2": 27.71,
+            "co": 0.61,
+            "o3": 96.87
           },
           "cpcb_sub_indices": {
-            "pm2_5": 91,
-            "pm10": 60,
+            "pm2_5": 88,
+            "pm10": 59,
             "no2": 32,
-            "so2": 36,
-            "co": 31,
-            "o3": 121
+            "so2": 35,
+            "co": 30,
+            "o3": 97
           },
           "is_cpcb_compliant": true
         }
@@ -952,26 +952,20 @@
         "predicted_dominant_pollutant": "O3",
         "highest_predicted_day": {
           "date": "2026-12-16",
-          "aqi": 125,
-          "category": "Moderate"
+          "aqi": 100,
+          "category": "Satisfactory"
         },
         "lowest_predicted_day": {
-          "date": "2026-12-12",
-          "aqi": 119,
-          "category": "Moderate"
+          "date": "2026-12-13",
+          "aqi": 95,
+          "category": "Satisfactory"
         },
         "largest_pollutant_shift": {
           "pollutant": "O3",
-          "magnitude": 9.66
+          "magnitude": 22.54
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 117,
-          "category": "Moderate",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 208,
@@ -1046,8 +1040,14 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 104,
-          "category": "Moderate",
+          "aqi": 98,
+          "category": "Satisfactory",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 72,
+          "category": "Satisfactory",
           "is_forecast": false
         }
       ],
@@ -1059,435 +1059,429 @@
     },
     "Bengaluru": {
       "city": "Bengaluru",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:42.056500Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:51.063917Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 107,
-      "latest_observed_category": "Moderate",
+      "latest_observed_aqi": 70,
+      "latest_observed_category": "Satisfactory",
       "latest_observed_pollutants": {
-        "pm2_5": 17.6,
-        "pm10": 19.5,
-        "no2": 11.1,
-        "so2": 7.7,
-        "co": 0.45,
-        "o3": 105.0
+        "pm2_5": 25.4,
+        "pm10": 26.9,
+        "no2": 28.5,
+        "so2": 9.5,
+        "co": 0.58,
+        "o3": 70.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            18.89,
-            20.61,
-            19.71,
-            20.04,
-            19.2,
-            17.16,
-            15.35
+            28.47,
+            28.42,
+            26.7,
+            26.03,
+            24.72,
+            25.24,
+            26.16
           ],
           "q10": [
-            6.73,
-            6.16,
-            3.29,
-            1.84,
-            0.0,
-            0.0,
-            0.0
+            14.33,
+            11.95,
+            8.02,
+            4.76,
+            2.04,
+            1.71,
+            1.6
           ],
           "q90": [
-            32.99,
-            37.95,
-            40.46,
-            42.83,
-            44.31,
-            43.05,
-            41.98
+            42.47,
+            45.86,
+            47.27,
+            48.54,
+            49.16,
+            50.44,
+            51.87
           ]
         },
         "pm10": {
           "point": [
-            20.98,
-            22.32,
-            21.56,
-            21.7,
-            20.73,
-            18.34,
-            16.64
+            29.96,
+            29.83,
+            27.81,
+            26.52,
+            25.16,
+            25.95,
+            27.03
           ],
           "q10": [
-            8.51,
-            7.44,
-            4.5,
-            2.61,
-            0.0,
-            0.0,
-            0.0
+            14.48,
+            11.89,
+            7.51,
+            3.38,
+            0.42,
+            0.08,
+            0.09
           ],
           "q90": [
-            35.01,
-            39.3,
-            42.09,
-            44.53,
-            46.18,
-            44.65,
-            44.03
+            44.69,
+            48.06,
+            49.52,
+            50.13,
+            50.99,
+            52.49,
+            53.96
           ]
         },
         "no2": {
           "point": [
-            12.78,
-            15.52,
-            16.24,
-            14.71,
-            13.13,
-            13.82,
-            13.55
+            21.97,
+            20.49,
+            18.1,
+            17.14,
+            17.58,
+            17.45,
+            17.27
           ],
           "q10": [
-            3.24,
-            4.64,
-            4.58,
-            3.37,
-            1.71,
-            2.07,
-            1.32
+            8.58,
+            7.25,
+            5.0,
+            4.08,
+            4.03,
+            3.9,
+            3.53
           ],
           "q90": [
-            28.13,
-            33.34,
-            34.92,
-            32.91,
-            31.41,
-            32.49,
-            32.69
+            41.59,
+            41.15,
+            38.99,
+            37.82,
+            39.04,
+            38.76,
+            38.9
           ]
         },
         "so2": {
           "point": [
-            5.93,
-            6.72,
-            6.8,
-            5.67,
-            5.18,
-            4.87,
-            4.53
+            9.39,
+            9.44,
+            9.22,
+            9.16,
+            9.02,
+            9.16,
+            9.39
           ],
           "q10": [
-            1.87,
-            2.24,
-            1.94,
-            0.44,
-            0.0,
-            0.0,
-            0.0
+            5.62,
+            5.02,
+            4.24,
+            3.85,
+            3.33,
+            3.4,
+            3.42
           ],
           "q90": [
-            11.02,
-            12.75,
-            13.82,
-            13.32,
-            13.35,
-            13.29,
-            13.36
+            13.84,
+            14.59,
+            15.13,
+            15.61,
+            15.9,
+            16.23,
+            16.72
           ]
         },
         "co": {
           "point": [
-            0.44,
-            0.45,
-            0.45,
-            0.44,
-            0.43,
-            0.44,
-            0.44
+            0.49,
+            0.47,
+            0.46,
+            0.46,
+            0.46,
+            0.46,
+            0.46
           ],
           "q10": [
-            0.28,
+            0.31,
+            0.3,
+            0.29,
             0.28,
             0.28,
             0.27,
-            0.25,
-            0.25,
-            0.25
+            0.27
           ],
           "q90": [
-            0.66,
-            0.69,
-            0.7,
-            0.69,
-            0.69,
-            0.69,
-            0.7
+            0.74,
+            0.73,
+            0.72,
+            0.71,
+            0.72,
+            0.72,
+            0.73
           ]
         },
         "o3": {
           "point": [
-            91.08,
-            84.57,
-            81.33,
-            83.14,
-            84.06,
-            80.4,
-            78.46
+            73.71,
+            73.53,
+            74.19,
+            74.49,
+            73.8,
+            73.34,
+            72.94
           ],
           "q10": [
-            61.96,
-            54.16,
-            49.79,
-            50.7,
-            50.52,
-            46.95,
-            44.92
+            51.47,
+            49.87,
+            48.99,
+            48.44,
+            46.64,
+            45.94,
+            45.06
           ],
           "q90": [
-            124.28,
-            119.93,
-            118.09,
-            121.09,
-            123.38,
-            118.97,
-            117.59
+            102.38,
+            104.64,
+            106.74,
+            107.76,
+            107.65,
+            107.42,
+            107.82
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 91,
+          "target_date": "2026-12-13",
+          "predicted_aqi": 74,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            63,
-            138
+            50,
+            112
           ],
-          "change_from_latest": -16,
-          "direct_aqi_prediction": 97,
+          "change_from_latest": 4,
+          "direct_aqi_prediction": 76,
           "predicted_pollutants": {
-            "pm2_5": 18.89,
-            "pm10": 20.98,
-            "no2": 12.78,
-            "so2": 5.93,
-            "co": 0.44,
-            "o3": 91.08
+            "pm2_5": 28.47,
+            "pm10": 29.96,
+            "no2": 21.97,
+            "so2": 9.39,
+            "co": 0.49,
+            "o3": 73.71
           },
           "cpcb_sub_indices": {
-            "pm2_5": 31,
-            "pm10": 21,
-            "no2": 16,
-            "so2": 7,
-            "co": 22,
-            "o3": 91
+            "pm2_5": 47,
+            "pm10": 30,
+            "no2": 27,
+            "so2": 12,
+            "co": 24,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 85,
+          "target_date": "2026-12-14",
+          "predicted_aqi": 74,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            58,
-            141
+            49,
+            121
           ],
-          "change_from_latest": -22,
-          "direct_aqi_prediction": 95,
+          "change_from_latest": 4,
+          "direct_aqi_prediction": 79,
           "predicted_pollutants": {
-            "pm2_5": 20.61,
-            "pm10": 22.32,
-            "no2": 15.52,
-            "so2": 6.72,
-            "co": 0.45,
-            "o3": 84.57
+            "pm2_5": 28.42,
+            "pm10": 29.83,
+            "no2": 20.49,
+            "so2": 9.44,
+            "co": 0.47,
+            "o3": 73.53
           },
           "cpcb_sub_indices": {
-            "pm2_5": 34,
-            "pm10": 22,
-            "no2": 19,
-            "so2": 8,
-            "co": 22,
-            "o3": 85
+            "pm2_5": 47,
+            "pm10": 30,
+            "no2": 26,
+            "so2": 12,
+            "co": 24,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 81,
+          "target_date": "2026-12-15",
+          "predicted_aqi": 74,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            55,
-            145
+            48,
+            126
           ],
-          "change_from_latest": -26,
-          "direct_aqi_prediction": 95,
+          "change_from_latest": 4,
+          "direct_aqi_prediction": 80,
           "predicted_pollutants": {
-            "pm2_5": 19.71,
-            "pm10": 21.56,
-            "no2": 16.24,
-            "so2": 6.8,
-            "co": 0.45,
-            "o3": 81.33
+            "pm2_5": 26.7,
+            "pm10": 27.81,
+            "no2": 18.1,
+            "so2": 9.22,
+            "co": 0.46,
+            "o3": 74.19
           },
           "cpcb_sub_indices": {
-            "pm2_5": 33,
-            "pm10": 22,
-            "no2": 20,
-            "so2": 8,
-            "co": 22,
-            "o3": 81
+            "pm2_5": 44,
+            "pm10": 28,
+            "no2": 23,
+            "so2": 12,
+            "co": 23,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 83,
+          "target_date": "2026-12-16",
+          "predicted_aqi": 74,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            54,
-            148
+            44,
+            125
           ],
-          "change_from_latest": -24,
-          "direct_aqi_prediction": 96,
+          "change_from_latest": 4,
+          "direct_aqi_prediction": 78,
           "predicted_pollutants": {
-            "pm2_5": 20.04,
-            "pm10": 21.7,
-            "no2": 14.71,
-            "so2": 5.67,
-            "co": 0.44,
-            "o3": 83.14
+            "pm2_5": 26.03,
+            "pm10": 26.52,
+            "no2": 17.14,
+            "so2": 9.16,
+            "co": 0.46,
+            "o3": 74.49
           },
           "cpcb_sub_indices": {
-            "pm2_5": 33,
-            "pm10": 22,
-            "no2": 18,
-            "so2": 7,
-            "co": 22,
-            "o3": 83
+            "pm2_5": 43,
+            "pm10": 27,
+            "no2": 21,
+            "so2": 11,
+            "co": 23,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 84,
+          "target_date": "2026-12-17",
+          "predicted_aqi": 74,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            50,
-            148
+            41,
+            125
           ],
-          "change_from_latest": -23,
-          "direct_aqi_prediction": 93,
+          "change_from_latest": 4,
+          "direct_aqi_prediction": 77,
           "predicted_pollutants": {
-            "pm2_5": 19.2,
-            "pm10": 20.73,
-            "no2": 13.13,
-            "so2": 5.18,
-            "co": 0.43,
-            "o3": 84.06
+            "pm2_5": 24.72,
+            "pm10": 25.16,
+            "no2": 17.58,
+            "so2": 9.02,
+            "co": 0.46,
+            "o3": 73.8
           },
           "cpcb_sub_indices": {
-            "pm2_5": 32,
-            "pm10": 21,
-            "no2": 16,
-            "so2": 6,
-            "co": 22,
-            "o3": 84
+            "pm2_5": 41,
+            "pm10": 25,
+            "no2": 22,
+            "so2": 11,
+            "co": 23,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 80,
+          "target_date": "2026-12-18",
+          "predicted_aqi": 73,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            45,
-            141
+            39,
+            125
           ],
-          "change_from_latest": -27,
-          "direct_aqi_prediction": 87,
+          "change_from_latest": 3,
+          "direct_aqi_prediction": 75,
           "predicted_pollutants": {
-            "pm2_5": 17.16,
-            "pm10": 18.34,
-            "no2": 13.82,
-            "so2": 4.87,
-            "co": 0.44,
-            "o3": 80.4
+            "pm2_5": 25.24,
+            "pm10": 25.95,
+            "no2": 17.45,
+            "so2": 9.16,
+            "co": 0.46,
+            "o3": 73.34
           },
           "cpcb_sub_indices": {
-            "pm2_5": 29,
-            "pm10": 18,
-            "no2": 17,
-            "so2": 6,
-            "co": 22,
-            "o3": 80
+            "pm2_5": 42,
+            "pm10": 26,
+            "no2": 22,
+            "so2": 11,
+            "co": 23,
+            "o3": 73
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 78,
+          "target_date": "2026-12-19",
+          "predicted_aqi": 73,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            41,
-            140
+            37,
+            125
           ],
-          "change_from_latest": -29,
-          "direct_aqi_prediction": 84,
+          "change_from_latest": 3,
+          "direct_aqi_prediction": 74,
           "predicted_pollutants": {
-            "pm2_5": 15.35,
-            "pm10": 16.64,
-            "no2": 13.55,
-            "so2": 4.53,
-            "co": 0.44,
-            "o3": 78.46
+            "pm2_5": 26.16,
+            "pm10": 27.03,
+            "no2": 17.27,
+            "so2": 9.39,
+            "co": 0.46,
+            "o3": 72.94
           },
           "cpcb_sub_indices": {
-            "pm2_5": 26,
-            "pm10": 17,
-            "no2": 17,
-            "so2": 6,
-            "co": 22,
-            "o3": 78
+            "pm2_5": 44,
+            "pm10": 27,
+            "no2": 22,
+            "so2": 12,
+            "co": 23,
+            "o3": 73
           },
           "is_cpcb_compliant": true
         }
       ],
       "insights": {
-        "trend_direction": "Modest Improvement Expected",
-        "trend_sentiment": "positive",
+        "trend_direction": "Relatively Stable Air Quality",
+        "trend_sentiment": "neutral",
         "predicted_dominant_pollutant": "O3",
         "highest_predicted_day": {
-          "date": "2026-12-12",
-          "aqi": 91,
+          "date": "2026-12-13",
+          "aqi": 74,
           "category": "Satisfactory"
         },
         "lowest_predicted_day": {
           "date": "2026-12-18",
-          "aqi": 78,
+          "aqi": 73,
           "category": "Satisfactory"
         },
         "largest_pollutant_shift": {
-          "pollutant": "O3",
-          "magnitude": 13.92
+          "pollutant": "NO2",
+          "magnitude": 6.53
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 73,
-          "category": "Satisfactory",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 98,
@@ -1562,8 +1556,14 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 107,
-          "category": "Moderate",
+          "aqi": 94,
+          "category": "Satisfactory",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 70,
+          "category": "Satisfactory",
           "is_forecast": false
         }
       ],
@@ -1575,435 +1575,429 @@
     },
     "Kolkata": {
       "city": "Kolkata",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:44.262166Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:51.994332Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 303,
-      "latest_observed_category": "Very Poor",
+      "latest_observed_aqi": 251,
+      "latest_observed_category": "Poor",
       "latest_observed_pollutants": {
-        "pm2_5": 123.9,
-        "pm10": 128.5,
-        "no2": 12.0,
-        "so2": 51.9,
-        "co": 1.04,
-        "o3": 189.0
+        "pm2_5": 105.2,
+        "pm10": 109.7,
+        "no2": 20.6,
+        "so2": 24.3,
+        "co": 1.13,
+        "o3": 86.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            96.4,
-            117.47,
-            120.94,
-            126.58,
-            120.52,
-            120.65,
-            112.26
+            130.36,
+            116.38,
+            133.13,
+            118.33,
+            121.28,
+            115.97,
+            118.21
           ],
           "q10": [
-            33.99,
-            45.65,
-            41.12,
-            45.03,
-            34.48,
-            34.48,
-            25.62
+            71.74,
+            46.38,
+            55.68,
+            37.15,
+            36.54,
+            30.28,
+            32.88
           ],
           "q90": [
-            157.57,
-            187.74,
-            196.8,
-            205.32,
-            201.23,
-            201.88,
-            193.84
+            189.11,
+            185.17,
+            209.34,
+            198.72,
+            205.17,
+            201.14,
+            204.22
           ]
         },
         "pm10": {
           "point": [
-            102.21,
-            121.58,
-            124.0,
-            130.13,
-            125.46,
-            125.35,
-            116.17
+            132.22,
+            116.92,
+            132.5,
+            120.15,
+            123.61,
+            118.78,
+            121.62
           ],
           "q10": [
-            38.65,
-            48.14,
-            42.33,
-            46.75,
-            37.76,
-            37.66,
-            27.96
+            72.0,
+            44.46,
+            52.15,
+            35.96,
+            35.92,
+            30.11,
+            33.38
           ],
           "q90": [
-            164.32,
-            193.37,
-            201.64,
-            210.46,
-            207.84,
-            208.08,
-            199.27
+            192.99,
+            188.53,
+            212.02,
+            203.6,
+            210.52,
+            206.63,
+            210.37
           ]
         },
         "no2": {
           "point": [
-            18.75,
-            20.48,
-            22.47,
-            22.59,
-            21.96,
-            21.71,
-            22.25
+            23.93,
+            25.19,
+            25.97,
+            25.92,
+            26.08,
+            25.75,
+            26.21
           ],
           "q10": [
-            3.35,
-            3.11,
-            3.61,
-            3.1,
-            1.53,
-            1.49,
-            1.82
+            8.77,
+            8.44,
+            8.13,
+            7.65,
+            7.18,
+            6.78,
+            6.94
           ],
           "q90": [
-            37.9,
-            41.64,
-            44.33,
-            44.9,
-            44.31,
-            44.19,
-            44.63
+            40.33,
+            42.78,
+            44.49,
+            44.58,
+            45.16,
+            44.84,
+            45.63
           ]
         },
         "so2": {
           "point": [
-            45.11,
-            44.1,
-            44.1,
-            43.91,
-            43.07,
-            43.46,
-            44.04
+            28.28,
+            29.22,
+            31.26,
+            33.38,
+            36.78,
+            39.36,
+            41.43
           ],
           "q10": [
-            31.1,
-            27.58,
-            24.73,
-            23.3,
-            20.64,
-            20.67,
-            20.51
+            12.44,
+            10.29,
+            10.12,
+            10.96,
+            13.18,
+            15.41,
+            17.36
           ],
           "q90": [
-            56.19,
-            56.98,
-            58.41,
-            58.95,
-            59.27,
-            60.27,
-            61.21
+            44.89,
+            47.23,
+            50.25,
+            52.62,
+            55.71,
+            57.97,
+            59.84
           ]
         },
         "co": {
           "point": [
-            1.01,
-            1.03,
-            1.06,
-            1.06,
-            1.04,
-            1.08,
-            1.07
+            1.11,
+            1.13,
+            1.14,
+            1.13,
+            1.14,
+            1.13,
+            1.15
           ],
           "q10": [
+            0.62,
+            0.6,
+            0.59,
+            0.58,
             0.56,
-            0.53,
-            0.54,
-            0.53,
-            0.48,
-            0.52,
-            0.51
+            0.55,
+            0.56
           ],
           "q90": [
-            1.55,
-            1.62,
-            1.66,
-            1.67,
             1.66,
             1.71,
-            1.71
+            1.75,
+            1.75,
+            1.78,
+            1.76,
+            1.81
           ]
         },
         "o3": {
           "point": [
-            124.99,
-            97.94,
-            82.94,
-            81.91,
-            87.56,
-            87.7,
-            88.53
+            78.8,
+            73.99,
+            73.24,
+            74.94,
+            77.21,
+            79.49,
+            81.23
           ],
           "q10": [
-            68.37,
-            47.15,
-            35.88,
-            35.49,
-            39.32,
-            39.71,
-            39.93
+            46.09,
+            40.4,
+            38.09,
+            38.83,
+            39.39,
+            41.33,
+            41.97
           ],
           "q90": [
-            218.23,
-            191.87,
-            172.37,
-            170.55,
-            176.18,
-            174.24,
-            174.25
+            127.69,
+            126.51,
+            127.3,
+            131.28,
+            134.5,
+            137.58,
+            139.57
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 221,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-13",
+          "predicted_aqi": 308,
+          "predicted_category": "Very Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            232,
-            338
+            139,
+            319
           ],
-          "change_from_latest": -82,
-          "direct_aqi_prediction": 299,
+          "change_from_latest": 57,
+          "direct_aqi_prediction": 250,
           "predicted_pollutants": {
-            "pm2_5": 96.4,
-            "pm10": 102.21,
-            "no2": 18.75,
-            "so2": 45.11,
-            "co": 1.01,
-            "o3": 124.99
+            "pm2_5": 130.36,
+            "pm10": 132.22,
+            "no2": 23.93,
+            "so2": 28.28,
+            "co": 1.11,
+            "o3": 78.8
           },
           "cpcb_sub_indices": {
-            "pm2_5": 221,
-            "pm10": 101,
-            "no2": 23,
-            "so2": 56,
-            "co": 50,
-            "o3": 137
+            "pm2_5": 308,
+            "pm10": 121,
+            "no2": 30,
+            "so2": 35,
+            "co": 56,
+            "o3": 79
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 292,
+          "target_date": "2026-12-14",
+          "predicted_aqi": 288,
           "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            196,
-            351
+            112,
+            330
           ],
-          "change_from_latest": -11,
-          "direct_aqi_prediction": 292,
+          "change_from_latest": 37,
+          "direct_aqi_prediction": 248,
           "predicted_pollutants": {
-            "pm2_5": 117.47,
-            "pm10": 121.58,
-            "no2": 20.48,
-            "so2": 44.1,
-            "co": 1.03,
-            "o3": 97.94
+            "pm2_5": 116.38,
+            "pm10": 116.92,
+            "no2": 25.19,
+            "so2": 29.22,
+            "co": 1.13,
+            "o3": 73.99
           },
           "cpcb_sub_indices": {
-            "pm2_5": 292,
-            "pm10": 114,
-            "no2": 26,
-            "so2": 55,
-            "co": 52,
-            "o3": 98
+            "pm2_5": 288,
+            "pm10": 111,
+            "no2": 31,
+            "so2": 37,
+            "co": 56,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 301,
+          "target_date": "2026-12-15",
+          "predicted_aqi": 310,
           "predicted_category": "Very Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            165,
-            360
+            106,
+            347
           ],
-          "change_from_latest": -2,
-          "direct_aqi_prediction": 290,
+          "change_from_latest": 59,
+          "direct_aqi_prediction": 259,
           "predicted_pollutants": {
-            "pm2_5": 120.94,
-            "pm10": 124.0,
-            "no2": 22.47,
-            "so2": 44.1,
-            "co": 1.06,
-            "o3": 82.94
+            "pm2_5": 133.13,
+            "pm10": 132.5,
+            "no2": 25.97,
+            "so2": 31.26,
+            "co": 1.14,
+            "o3": 73.24
           },
           "cpcb_sub_indices": {
-            "pm2_5": 301,
-            "pm10": 116,
-            "no2": 28,
-            "so2": 55,
-            "co": 53,
-            "o3": 83
+            "pm2_5": 310,
+            "pm10": 122,
+            "no2": 32,
+            "so2": 39,
+            "co": 57,
+            "o3": 73
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 305,
-          "predicted_category": "Very Poor",
+          "target_date": "2026-12-16",
+          "predicted_aqi": 294,
+          "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            151,
-            358
+            112,
+            355
           ],
-          "change_from_latest": 2,
-          "direct_aqi_prediction": 288,
+          "change_from_latest": 43,
+          "direct_aqi_prediction": 270,
           "predicted_pollutants": {
-            "pm2_5": 126.58,
-            "pm10": 130.13,
-            "no2": 22.59,
-            "so2": 43.91,
-            "co": 1.06,
-            "o3": 81.91
+            "pm2_5": 118.33,
+            "pm10": 120.15,
+            "no2": 25.92,
+            "so2": 33.38,
+            "co": 1.13,
+            "o3": 74.94
           },
           "cpcb_sub_indices": {
-            "pm2_5": 305,
-            "pm10": 120,
-            "no2": 28,
-            "so2": 55,
-            "co": 53,
-            "o3": 82
+            "pm2_5": 294,
+            "pm10": 113,
+            "no2": 32,
+            "so2": 42,
+            "co": 56,
+            "o3": 75
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 300,
-          "predicted_category": "Poor",
+          "target_date": "2026-12-17",
+          "predicted_aqi": 301,
+          "predicted_category": "Very Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            137,
-            365
+            124,
+            371
           ],
-          "change_from_latest": -3,
-          "direct_aqi_prediction": 289,
+          "change_from_latest": 50,
+          "direct_aqi_prediction": 288,
           "predicted_pollutants": {
-            "pm2_5": 120.52,
-            "pm10": 125.46,
-            "no2": 21.96,
-            "so2": 43.07,
-            "co": 1.04,
-            "o3": 87.56
+            "pm2_5": 121.28,
+            "pm10": 123.61,
+            "no2": 26.08,
+            "so2": 36.78,
+            "co": 1.14,
+            "o3": 77.21
           },
           "cpcb_sub_indices": {
-            "pm2_5": 300,
-            "pm10": 117,
-            "no2": 27,
-            "so2": 54,
-            "co": 52,
-            "o3": 88
+            "pm2_5": 301,
+            "pm10": 116,
+            "no2": 33,
+            "so2": 46,
+            "co": 57,
+            "o3": 77
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 300,
+          "target_date": "2026-12-18",
+          "predicted_aqi": 287,
           "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            138,
-            365
+            143,
+            373
           ],
-          "change_from_latest": -3,
-          "direct_aqi_prediction": 292,
+          "change_from_latest": 36,
+          "direct_aqi_prediction": 300,
           "predicted_pollutants": {
-            "pm2_5": 120.65,
-            "pm10": 125.35,
-            "no2": 21.71,
-            "so2": 43.46,
-            "co": 1.08,
-            "o3": 87.7
+            "pm2_5": 115.97,
+            "pm10": 118.78,
+            "no2": 25.75,
+            "so2": 39.36,
+            "co": 1.13,
+            "o3": 79.49
           },
           "cpcb_sub_indices": {
-            "pm2_5": 300,
-            "pm10": 117,
-            "no2": 27,
-            "so2": 54,
-            "co": 54,
-            "o3": 88
+            "pm2_5": 287,
+            "pm10": 113,
+            "no2": 32,
+            "so2": 49,
+            "co": 56,
+            "o3": 79
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 274,
+          "target_date": "2026-12-19",
+          "predicted_aqi": 294,
           "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            141,
-            367
+            150,
+            374
           ],
-          "change_from_latest": -29,
-          "direct_aqi_prediction": 299,
+          "change_from_latest": 43,
+          "direct_aqi_prediction": 307,
           "predicted_pollutants": {
-            "pm2_5": 112.26,
-            "pm10": 116.17,
-            "no2": 22.25,
-            "so2": 44.04,
-            "co": 1.07,
-            "o3": 88.53
+            "pm2_5": 118.21,
+            "pm10": 121.62,
+            "no2": 26.21,
+            "so2": 41.43,
+            "co": 1.15,
+            "o3": 81.23
           },
           "cpcb_sub_indices": {
-            "pm2_5": 274,
-            "pm10": 111,
-            "no2": 28,
-            "so2": 55,
-            "co": 54,
-            "o3": 89
+            "pm2_5": 294,
+            "pm10": 114,
+            "no2": 33,
+            "so2": 52,
+            "co": 57,
+            "o3": 81
           },
           "is_cpcb_compliant": true
         }
       ],
       "insights": {
-        "trend_direction": "Noticeable Improvement Expected",
-        "trend_sentiment": "positive",
+        "trend_direction": "Noticeable Increase in AQI",
+        "trend_sentiment": "negative",
         "predicted_dominant_pollutant": "PM2.5",
         "highest_predicted_day": {
           "date": "2026-12-15",
-          "aqi": 305,
+          "aqi": 310,
           "category": "Very Poor"
         },
         "lowest_predicted_day": {
-          "date": "2026-12-12",
-          "aqi": 221,
+          "date": "2026-12-18",
+          "aqi": 287,
           "category": "Poor"
         },
         "largest_pollutant_shift": {
-          "pollutant": "O3",
-          "magnitude": 64.01
+          "pollutant": "PM2.5",
+          "magnitude": 25.16
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 129,
-          "category": "Moderate",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 135,
@@ -2078,8 +2072,14 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 303,
+          "aqi": 332,
           "category": "Very Poor",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 251,
+          "category": "Poor",
           "is_forecast": false
         }
       ],
@@ -2091,405 +2091,405 @@
     },
     "Chennai": {
       "city": "Chennai",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:46.145194Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:52.900150Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 104,
-      "latest_observed_category": "Moderate",
+      "latest_observed_aqi": 83,
+      "latest_observed_category": "Satisfactory",
       "latest_observed_pollutants": {
-        "pm2_5": 31.3,
-        "pm10": 39.3,
-        "no2": 3.9,
-        "so2": 7.9,
-        "co": 0.3,
-        "o3": 103.0
+        "pm2_5": 32.9,
+        "pm10": 42.0,
+        "no2": 10.7,
+        "so2": 7.0,
+        "co": 0.24,
+        "o3": 83.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            28.17,
-            28.88,
-            31.44,
-            36.05,
-            37.62,
-            37.24,
-            37.47
+            34.15,
+            35.31,
+            37.4,
+            40.77,
+            40.26,
+            40.9,
+            41.33
           ],
           "q10": [
-            15.17,
-            9.18,
-            7.29,
-            9.85,
-            9.37,
-            8.13,
-            7.53
+            24.41,
+            19.54,
+            16.04,
+            15.98,
+            12.98,
+            12.65,
+            12.07
           ],
           "q90": [
-            40.02,
-            46.45,
-            52.27,
-            57.07,
-            60.0,
-            59.52,
-            59.72
+            42.9,
+            50.4,
+            57.43,
+            62.49,
+            64.99,
+            65.76,
+            66.4
           ]
         },
         "pm10": {
           "point": [
-            36.84,
-            37.28,
-            39.27,
-            43.18,
-            44.43,
-            44.08,
-            44.41
+            43.08,
+            43.15,
+            44.54,
+            47.08,
+            46.45,
+            46.61,
+            47.68
           ],
           "q10": [
-            22.41,
-            15.36,
-            12.37,
-            14.11,
-            12.74,
-            11.15,
-            10.29
+            32.82,
+            26.92,
+            22.19,
+            20.97,
+            16.93,
+            15.79,
+            15.41
           ],
           "q90": [
-            48.91,
-            55.4,
-            60.5,
-            64.42,
-            67.1,
-            66.79,
-            66.93
+            52.23,
+            58.46,
+            64.82,
+            69.36,
+            72.04,
+            72.61,
+            73.96
           ]
         },
         "no2": {
           "point": [
-            3.92,
-            4.51,
-            4.55,
-            4.32,
-            4.04,
-            4.22,
-            4.31
+            10.11,
+            8.56,
+            7.18,
+            5.78,
+            6.02,
+            5.72,
+            5.81
           ],
           "q10": [
-            2.01,
-            2.26,
-            2.13,
-            1.95,
-            1.59,
-            1.68,
-            1.67
+            5.33,
+            3.98,
+            2.87,
+            1.87,
+            2.11,
+            1.92,
+            2.01
           ],
           "q90": [
-            6.51,
-            7.64,
-            7.8,
-            7.53,
-            7.27,
-            7.59,
-            7.79
+            15.51,
+            14.27,
+            12.85,
+            11.14,
+            11.61,
+            11.32,
+            11.49
           ]
         },
         "so2": {
           "point": [
-            7.78,
-            7.74,
-            7.84,
-            8.19,
-            8.16,
-            8.11,
-            7.82
+            7.02,
+            7.27,
+            7.28,
+            7.12,
+            6.96,
+            7.21,
+            7.24
           ],
           "q10": [
-            5.36,
-            4.31,
-            3.65,
-            3.54,
-            3.09,
-            2.82,
-            2.37
+            5.16,
+            4.62,
+            4.15,
+            3.64,
+            2.98,
+            3.03,
+            2.92
           ],
           "q90": [
-            10.44,
-            11.51,
-            12.55,
-            13.4,
-            13.92,
-            14.02,
-            14.04
+            9.14,
+            10.36,
+            11.08,
+            11.56,
+            12.04,
+            12.61,
+            13.06
           ]
         },
         "co": {
           "point": [
-            0.29,
-            0.29,
-            0.29,
-            0.29,
-            0.29,
-            0.29,
-            0.29
+            0.25,
+            0.26,
+            0.26,
+            0.26,
+            0.26,
+            0.27,
+            0.27
           ],
           "q10": [
-            0.22,
-            0.21,
-            0.2,
             0.2,
             0.19,
             0.19,
-            0.19
+            0.19,
+            0.19,
+            0.19,
+            0.18
           ],
           "q90": [
+            0.33,
+            0.35,
+            0.36,
+            0.36,
             0.37,
-            0.39,
-            0.39,
-            0.4,
-            0.4,
-            0.39,
-            0.39
+            0.37,
+            0.38
           ]
         },
         "o3": {
           "point": [
-            104.07,
-            103.36,
-            102.13,
-            102.42,
-            101.79,
-            103.08,
-            105.32
+            83.76,
+            85.23,
+            88.1,
+            91.27,
+            93.63,
+            96.38,
+            96.35
           ],
           "q10": [
-            86.42,
-            78.69,
-            73.16,
-            69.46,
-            65.11,
-            64.06,
-            64.16
+            64.34,
+            60.58,
+            58.84,
+            58.4,
+            56.46,
+            57.05,
+            55.01
           ],
           "q90": [
-            118.5,
-            123.64,
-            126.36,
-            128.05,
-            130.75,
-            132.41,
-            135.54
+            103.68,
+            111.24,
+            119.61,
+            124.73,
+            130.62,
+            134.4,
+            136.86
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 106,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-13",
+          "predicted_aqi": 84,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            83,
-            124
+            60,
+            102
           ],
-          "change_from_latest": 2,
-          "direct_aqi_prediction": 104,
+          "change_from_latest": 1,
+          "direct_aqi_prediction": 80,
           "predicted_pollutants": {
-            "pm2_5": 28.17,
-            "pm10": 36.84,
-            "no2": 3.92,
-            "so2": 7.78,
-            "co": 0.29,
-            "o3": 104.07
+            "pm2_5": 34.15,
+            "pm10": 43.08,
+            "no2": 10.11,
+            "so2": 7.02,
+            "co": 0.25,
+            "o3": 83.76
           },
           "cpcb_sub_indices": {
-            "pm2_5": 47,
-            "pm10": 37,
-            "no2": 5,
-            "so2": 10,
-            "co": 14,
-            "o3": 106
+            "pm2_5": 57,
+            "pm10": 43,
+            "no2": 13,
+            "so2": 9,
+            "co": 12,
+            "o3": 84
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 105,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-14",
+          "predicted_aqi": 85,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            73,
-            129
+            54,
+            108
           ],
-          "change_from_latest": 1,
-          "direct_aqi_prediction": 102,
+          "change_from_latest": 2,
+          "direct_aqi_prediction": 79,
           "predicted_pollutants": {
-            "pm2_5": 28.88,
-            "pm10": 37.28,
-            "no2": 4.51,
-            "so2": 7.74,
-            "co": 0.29,
-            "o3": 103.36
+            "pm2_5": 35.31,
+            "pm10": 43.15,
+            "no2": 8.56,
+            "so2": 7.27,
+            "co": 0.26,
+            "o3": 85.23
           },
           "cpcb_sub_indices": {
-            "pm2_5": 48,
-            "pm10": 37,
-            "no2": 6,
-            "so2": 10,
-            "co": 14,
-            "o3": 105
+            "pm2_5": 59,
+            "pm10": 43,
+            "no2": 11,
+            "so2": 9,
+            "co": 13,
+            "o3": 85
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 103,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-15",
+          "predicted_aqi": 88,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            67,
-            136
+            55,
+            119
           ],
-          "change_from_latest": -1,
-          "direct_aqi_prediction": 102,
+          "change_from_latest": 5,
+          "direct_aqi_prediction": 84,
           "predicted_pollutants": {
-            "pm2_5": 31.44,
-            "pm10": 39.27,
-            "no2": 4.55,
-            "so2": 7.84,
-            "co": 0.29,
-            "o3": 102.13
+            "pm2_5": 37.4,
+            "pm10": 44.54,
+            "no2": 7.18,
+            "so2": 7.28,
+            "co": 0.26,
+            "o3": 88.1
           },
           "cpcb_sub_indices": {
-            "pm2_5": 52,
-            "pm10": 39,
-            "no2": 6,
-            "so2": 10,
-            "co": 14,
-            "o3": 103
+            "pm2_5": 62,
+            "pm10": 45,
+            "no2": 9,
+            "so2": 9,
+            "co": 13,
+            "o3": 88
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 104,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-16",
+          "predicted_aqi": 91,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            64,
-            141
+            56,
+            128
           ],
-          "change_from_latest": 0,
-          "direct_aqi_prediction": 104,
+          "change_from_latest": 8,
+          "direct_aqi_prediction": 90,
           "predicted_pollutants": {
-            "pm2_5": 36.05,
-            "pm10": 43.18,
-            "no2": 4.32,
-            "so2": 8.19,
-            "co": 0.29,
-            "o3": 102.42
+            "pm2_5": 40.77,
+            "pm10": 47.08,
+            "no2": 5.78,
+            "so2": 7.12,
+            "co": 0.26,
+            "o3": 91.27
           },
           "cpcb_sub_indices": {
-            "pm2_5": 60,
-            "pm10": 43,
-            "no2": 5,
-            "so2": 10,
-            "co": 14,
-            "o3": 104
+            "pm2_5": 68,
+            "pm10": 47,
+            "no2": 7,
+            "so2": 9,
+            "co": 13,
+            "o3": 91
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 103,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-17",
+          "predicted_aqi": 94,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            58,
-            145
+            57,
+            137
           ],
-          "change_from_latest": -1,
-          "direct_aqi_prediction": 103,
+          "change_from_latest": 11,
+          "direct_aqi_prediction": 94,
           "predicted_pollutants": {
-            "pm2_5": 37.62,
-            "pm10": 44.43,
-            "no2": 4.04,
-            "so2": 8.16,
-            "co": 0.29,
-            "o3": 101.79
+            "pm2_5": 40.26,
+            "pm10": 46.45,
+            "no2": 6.02,
+            "so2": 6.96,
+            "co": 0.26,
+            "o3": 93.63
           },
           "cpcb_sub_indices": {
-            "pm2_5": 63,
-            "pm10": 44,
-            "no2": 5,
-            "so2": 10,
-            "co": 14,
-            "o3": 103
+            "pm2_5": 67,
+            "pm10": 46,
+            "no2": 8,
+            "so2": 9,
+            "co": 13,
+            "o3": 94
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 105,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-18",
+          "predicted_aqi": 96,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            56,
-            148
+            60,
+            144
           ],
-          "change_from_latest": 1,
-          "direct_aqi_prediction": 104,
+          "change_from_latest": 13,
+          "direct_aqi_prediction": 100,
           "predicted_pollutants": {
-            "pm2_5": 37.24,
-            "pm10": 44.08,
-            "no2": 4.22,
-            "so2": 8.11,
-            "co": 0.29,
-            "o3": 103.08
+            "pm2_5": 40.9,
+            "pm10": 46.61,
+            "no2": 5.72,
+            "so2": 7.21,
+            "co": 0.27,
+            "o3": 96.38
           },
           "cpcb_sub_indices": {
-            "pm2_5": 62,
-            "pm10": 44,
-            "no2": 5,
-            "so2": 10,
+            "pm2_5": 68,
+            "pm10": 47,
+            "no2": 7,
+            "so2": 9,
             "co": 14,
-            "o3": 105
+            "o3": 96
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 108,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-19",
+          "predicted_aqi": 96,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            56,
-            153
+            59,
+            149
           ],
-          "change_from_latest": 4,
-          "direct_aqi_prediction": 107,
+          "change_from_latest": 13,
+          "direct_aqi_prediction": 101,
           "predicted_pollutants": {
-            "pm2_5": 37.47,
-            "pm10": 44.41,
-            "no2": 4.31,
-            "so2": 7.82,
-            "co": 0.29,
-            "o3": 105.32
+            "pm2_5": 41.33,
+            "pm10": 47.68,
+            "no2": 5.81,
+            "so2": 7.24,
+            "co": 0.27,
+            "o3": 96.35
           },
           "cpcb_sub_indices": {
-            "pm2_5": 62,
-            "pm10": 44,
-            "no2": 5,
-            "so2": 10,
+            "pm2_5": 69,
+            "pm10": 48,
+            "no2": 7,
+            "so2": 9,
             "co": 14,
-            "o3": 108
+            "o3": 96
           },
           "is_cpcb_compliant": true
         }
@@ -2500,26 +2500,20 @@
         "predicted_dominant_pollutant": "O3",
         "highest_predicted_day": {
           "date": "2026-12-18",
-          "aqi": 108,
-          "category": "Moderate"
+          "aqi": 96,
+          "category": "Satisfactory"
         },
         "lowest_predicted_day": {
-          "date": "2026-12-14",
-          "aqi": 103,
-          "category": "Moderate"
+          "date": "2026-12-13",
+          "aqi": 84,
+          "category": "Satisfactory"
         },
         "largest_pollutant_shift": {
           "pollutant": "PM2.5",
-          "magnitude": 3.13
+          "magnitude": 1.25
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 112,
-          "category": "Moderate",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 112,
@@ -2594,8 +2588,14 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 104,
-          "category": "Moderate",
+          "aqi": 96,
+          "category": "Satisfactory",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 83,
+          "category": "Satisfactory",
           "is_forecast": false
         }
       ],
@@ -2607,405 +2607,405 @@
     },
     "Hyderabad": {
       "city": "Hyderabad",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:48.364509Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:53.816863Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 181,
-      "latest_observed_category": "Moderate",
+      "latest_observed_aqi": 96,
+      "latest_observed_category": "Satisfactory",
       "latest_observed_pollutants": {
-        "pm2_5": 44.6,
-        "pm10": 48.2,
-        "no2": 9.8,
-        "so2": 16.7,
-        "co": 0.68,
-        "o3": 155.0
+        "pm2_5": 54.8,
+        "pm10": 58.4,
+        "no2": 18.4,
+        "so2": 11.2,
+        "co": 0.58,
+        "o3": 96.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            38.81,
-            38.73,
-            41.28,
-            39.53,
-            37.27,
-            38.08,
-            36.76
+            50.65,
+            50.45,
+            50.02,
+            48.94,
+            47.96,
+            48.07,
+            48.57
           ],
           "q10": [
-            18.5,
-            16.98,
-            18.21,
-            15.11,
-            11.68,
-            11.97,
-            10.0
+            34.77,
+            32.4,
+            30.24,
+            27.24,
+            24.83,
+            24.58,
+            24.64
           ],
           "q90": [
-            56.29,
-            57.49,
-            61.23,
-            60.3,
-            59.16,
-            60.02,
-            59.17
+            62.42,
+            63.54,
+            64.59,
+            64.47,
+            64.67,
+            65.18,
+            65.92
           ]
         },
         "pm10": {
           "point": [
-            42.38,
-            41.69,
-            42.93,
-            40.82,
-            38.97,
-            39.16,
-            38.39
+            54.35,
+            53.63,
+            52.91,
+            52.13,
+            51.14,
+            51.36,
+            51.53
           ],
           "q10": [
-            19.58,
-            16.89,
-            16.01,
-            11.98,
-            8.17,
-            7.66,
-            5.92
+            36.16,
+            33.18,
+            30.57,
+            27.81,
+            25.23,
+            24.92,
+            24.46
           ],
           "q90": [
-            61.58,
-            62.89,
-            66.23,
-            65.61,
-            65.52,
-            65.98,
-            65.82
+            68.49,
+            69.43,
+            70.6,
+            70.71,
+            71.16,
+            71.79,
+            72.17
           ]
         },
         "no2": {
           "point": [
-            9.64,
-            10.47,
-            10.79,
-            10.51,
-            9.85,
-            9.97,
-            9.9
+            13.01,
+            12.65,
+            12.56,
+            12.11,
+            12.09,
+            11.94,
+            11.89
           ],
           "q10": [
-            4.05,
-            4.3,
-            4.3,
-            3.92,
-            3.03,
-            3.05,
-            2.85
+            6.25,
+            5.88,
+            5.65,
+            5.17,
+            5.0,
+            4.88,
+            4.76
           ],
           "q90": [
-            17.1,
-            18.82,
-            19.43,
-            19.26,
-            18.73,
-            19.1,
-            19.08
+            21.71,
+            21.57,
+            21.73,
+            21.15,
+            21.46,
+            21.28,
+            21.44
           ]
         },
         "so2": {
           "point": [
-            14.79,
-            14.27,
-            14.8,
+            13.72,
+            14.12,
             13.59,
-            13.02,
-            13.33,
-            13.24
+            13.57,
+            13.41,
+            13.6,
+            13.73
           ],
           "q10": [
-            8.24,
-            7.35,
-            7.57,
-            5.96,
-            5.07,
-            5.21,
-            4.92
+            8.17,
+            8.1,
+            7.18,
+            6.79,
+            6.31,
+            6.31,
+            6.2
           ],
           "q90": [
-            20.82,
-            20.75,
-            21.76,
-            20.95,
-            20.71,
-            20.92,
-            20.93
+            19.18,
+            20.01,
+            19.96,
+            20.07,
+            20.15,
+            20.33,
+            20.54
           ]
         },
         "co": {
           "point": [
-            0.5,
-            0.51,
+            0.55,
+            0.56,
+            0.56,
             0.53,
-            0.52,
-            0.49,
-            0.5,
-            0.49
+            0.54,
+            0.53,
+            0.53
           ],
           "q10": [
+            0.41,
+            0.39,
+            0.38,
+            0.37,
+            0.37,
             0.36,
-            0.35,
-            0.36,
-            0.35,
-            0.32,
-            0.33,
-            0.31
+            0.35
           ],
           "q90": [
-            0.75,
             0.78,
+            0.81,
             0.82,
+            0.79,
             0.8,
             0.78,
-            0.78,
-            0.77
+            0.8
           ]
         },
         "o3": {
           "point": [
-            147.07,
-            143.41,
-            139.68,
-            136.92,
-            139.13,
-            139.53,
-            138.07
+            105.43,
+            100.77,
+            99.34,
+            100.72,
+            100.86,
+            100.24,
+            100.85
           ],
           "q10": [
-            120.63,
-            114.06,
-            107.74,
-            102.68,
-            102.61,
-            102.03,
-            97.8
+            75.41,
+            67.41,
+            63.35,
+            62.85,
+            60.87,
+            59.42,
+            59.06
           ],
           "q90": [
-            165.88,
-            165.73,
-            164.46,
-            162.48,
-            167.72,
-            168.21,
-            168.64
+            135.76,
+            134.54,
+            136.05,
+            139.5,
+            141.42,
+            141.24,
+            142.51
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 169,
+          "target_date": "2026-12-13",
+          "predicted_aqi": 108,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            146,
-            193
+            84,
+            154
           ],
-          "change_from_latest": -12,
-          "direct_aqi_prediction": 173,
+          "change_from_latest": 12,
+          "direct_aqi_prediction": 118,
           "predicted_pollutants": {
-            "pm2_5": 38.81,
-            "pm10": 42.38,
-            "no2": 9.64,
-            "so2": 14.79,
-            "co": 0.5,
-            "o3": 147.07
+            "pm2_5": 50.65,
+            "pm10": 54.35,
+            "no2": 13.01,
+            "so2": 13.72,
+            "co": 0.55,
+            "o3": 105.43
           },
           "cpcb_sub_indices": {
-            "pm2_5": 65,
-            "pm10": 42,
-            "no2": 12,
-            "so2": 18,
-            "co": 25,
-            "o3": 169
+            "pm2_5": 84,
+            "pm10": 54,
+            "no2": 16,
+            "so2": 17,
+            "co": 28,
+            "o3": 108
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 164,
+          "target_date": "2026-12-14",
+          "predicted_aqi": 101,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            143,
-            197
+            50,
+            136
           ],
-          "change_from_latest": -17,
-          "direct_aqi_prediction": 174,
+          "change_from_latest": 5,
+          "direct_aqi_prediction": 91,
           "predicted_pollutants": {
-            "pm2_5": 38.73,
-            "pm10": 41.69,
-            "no2": 10.47,
-            "so2": 14.27,
-            "co": 0.51,
-            "o3": 143.41
+            "pm2_5": 50.45,
+            "pm10": 53.63,
+            "no2": 12.65,
+            "so2": 14.12,
+            "co": 0.56,
+            "o3": 100.77
           },
           "cpcb_sub_indices": {
-            "pm2_5": 65,
-            "pm10": 42,
-            "no2": 13,
+            "pm2_5": 84,
+            "pm10": 54,
+            "no2": 16,
             "so2": 18,
-            "co": 26,
-            "o3": 164
+            "co": 28,
+            "o3": 101
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 158,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-15",
+          "predicted_aqi": 99,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            140,
-            198
+            45,
+            148
           ],
-          "change_from_latest": -23,
-          "direct_aqi_prediction": 173,
+          "change_from_latest": 3,
+          "direct_aqi_prediction": 95,
           "predicted_pollutants": {
-            "pm2_5": 41.28,
-            "pm10": 42.93,
-            "no2": 10.79,
-            "so2": 14.8,
-            "co": 0.53,
-            "o3": 139.68
+            "pm2_5": 50.02,
+            "pm10": 52.91,
+            "no2": 12.56,
+            "so2": 13.59,
+            "co": 0.56,
+            "o3": 99.34
           },
           "cpcb_sub_indices": {
-            "pm2_5": 69,
-            "pm10": 43,
-            "no2": 13,
-            "so2": 18,
-            "co": 26,
-            "o3": 158
+            "pm2_5": 83,
+            "pm10": 53,
+            "no2": 16,
+            "so2": 17,
+            "co": 28,
+            "o3": 99
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 154,
+          "target_date": "2026-12-16",
+          "predicted_aqi": 101,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            132,
-            195
+            28,
+            146
           ],
-          "change_from_latest": -27,
-          "direct_aqi_prediction": 168,
+          "change_from_latest": 5,
+          "direct_aqi_prediction": 86,
           "predicted_pollutants": {
-            "pm2_5": 39.53,
-            "pm10": 40.82,
-            "no2": 10.51,
-            "so2": 13.59,
-            "co": 0.52,
-            "o3": 136.92
+            "pm2_5": 48.94,
+            "pm10": 52.13,
+            "no2": 12.11,
+            "so2": 13.57,
+            "co": 0.53,
+            "o3": 100.72
           },
           "cpcb_sub_indices": {
-            "pm2_5": 66,
-            "pm10": 41,
-            "no2": 13,
+            "pm2_5": 82,
+            "pm10": 52,
+            "no2": 15,
             "so2": 17,
             "co": 26,
-            "o3": 154
+            "o3": 101
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 158,
+          "target_date": "2026-12-17",
+          "predicted_aqi": 101,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            127,
-            196
+            12,
+            143
           ],
-          "change_from_latest": -23,
-          "direct_aqi_prediction": 166,
+          "change_from_latest": 5,
+          "direct_aqi_prediction": 76,
           "predicted_pollutants": {
-            "pm2_5": 37.27,
-            "pm10": 38.97,
-            "no2": 9.85,
-            "so2": 13.02,
-            "co": 0.49,
-            "o3": 139.13
+            "pm2_5": 47.96,
+            "pm10": 51.14,
+            "no2": 12.09,
+            "so2": 13.41,
+            "co": 0.54,
+            "o3": 100.86
           },
           "cpcb_sub_indices": {
-            "pm2_5": 62,
-            "pm10": 39,
-            "no2": 12,
-            "so2": 16,
-            "co": 24,
-            "o3": 158
+            "pm2_5": 80,
+            "pm10": 51,
+            "no2": 15,
+            "so2": 17,
+            "co": 27,
+            "o3": 101
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 158,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-18",
+          "predicted_aqi": 100,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            128,
-            201
+            5,
+            143
           ],
-          "change_from_latest": -23,
-          "direct_aqi_prediction": 170,
+          "change_from_latest": 4,
+          "direct_aqi_prediction": 75,
           "predicted_pollutants": {
-            "pm2_5": 38.08,
-            "pm10": 39.16,
-            "no2": 9.97,
-            "so2": 13.33,
-            "co": 0.5,
-            "o3": 139.53
+            "pm2_5": 48.07,
+            "pm10": 51.36,
+            "no2": 11.94,
+            "so2": 13.6,
+            "co": 0.53,
+            "o3": 100.24
           },
           "cpcb_sub_indices": {
-            "pm2_5": 63,
-            "pm10": 39,
-            "no2": 12,
+            "pm2_5": 80,
+            "pm10": 51,
+            "no2": 15,
             "so2": 17,
-            "co": 25,
-            "o3": 158
+            "co": 26,
+            "o3": 100
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 156,
+          "target_date": "2026-12-19",
+          "predicted_aqi": 101,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            120,
-            199
+            7,
+            152
           ],
-          "change_from_latest": -25,
-          "direct_aqi_prediction": 166,
+          "change_from_latest": 5,
+          "direct_aqi_prediction": 83,
           "predicted_pollutants": {
-            "pm2_5": 36.76,
-            "pm10": 38.39,
-            "no2": 9.9,
-            "so2": 13.24,
-            "co": 0.49,
-            "o3": 138.07
+            "pm2_5": 48.57,
+            "pm10": 51.53,
+            "no2": 11.89,
+            "so2": 13.73,
+            "co": 0.53,
+            "o3": 100.85
           },
           "cpcb_sub_indices": {
-            "pm2_5": 61,
-            "pm10": 38,
-            "no2": 12,
+            "pm2_5": 81,
+            "pm10": 52,
+            "no2": 15,
             "so2": 17,
-            "co": 24,
-            "o3": 156
+            "co": 26,
+            "o3": 101
           },
           "is_cpcb_compliant": true
         }
@@ -3015,27 +3015,21 @@
         "trend_sentiment": "neutral",
         "predicted_dominant_pollutant": "O3",
         "highest_predicted_day": {
-          "date": "2026-12-12",
-          "aqi": 169,
+          "date": "2026-12-13",
+          "aqi": 108,
           "category": "Moderate"
         },
         "lowest_predicted_day": {
           "date": "2026-12-15",
-          "aqi": 154,
-          "category": "Moderate"
+          "aqi": 99,
+          "category": "Satisfactory"
         },
         "largest_pollutant_shift": {
           "pollutant": "O3",
-          "magnitude": 7.93
+          "magnitude": 9.43
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 78,
-          "category": "Satisfactory",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 112,
@@ -3110,8 +3104,14 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 181,
+          "aqi": 145,
           "category": "Moderate",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 96,
+          "category": "Satisfactory",
           "is_forecast": false
         }
       ],
@@ -3123,405 +3123,405 @@
     },
     "Ahmedabad": {
       "city": "Ahmedabad",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:50.316197Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:55.122481Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 74,
+      "latest_observed_aqi": 66,
       "latest_observed_category": "Satisfactory",
       "latest_observed_pollutants": {
-        "pm2_5": 36.4,
-        "pm10": 56.3,
-        "no2": 12.6,
-        "so2": 9.0,
-        "co": 0.51,
-        "o3": 74.0
+        "pm2_5": 36.0,
+        "pm10": 54.6,
+        "no2": 19.1,
+        "so2": 7.4,
+        "co": 0.33,
+        "o3": 66.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            41.31,
-            40.88,
-            40.66,
-            43.76,
-            44.34,
-            43.59,
-            42.53
+            38.23,
+            38.33,
+            41.01,
+            42.04,
+            41.3,
+            38.49,
+            38.58
           ],
           "q10": [
-            28.06,
-            25.74,
             24.61,
-            27.74,
-            28.07,
-            27.58,
-            26.44
+            23.05,
+            25.01,
+            25.77,
+            24.65,
+            22.3,
+            22.43
           ],
           "q90": [
-            54.38,
-            55.58,
-            56.29,
-            59.47,
-            60.52,
-            59.51,
-            58.54
+            52.71,
+            54.72,
+            58.29,
+            59.44,
+            59.45,
+            56.46,
+            56.74
           ]
         },
         "pm10": {
           "point": [
-            52.51,
-            49.54,
-            47.91,
-            52.23,
-            52.87,
-            51.99,
-            50.34
+            51.55,
+            49.46,
+            51.44,
+            51.68,
+            51.5,
+            49.27,
+            48.59
           ],
           "q10": [
-            39.67,
-            34.78,
-            32.32,
-            37.71,
-            38.29,
-            37.29,
-            35.43
+            38.69,
+            35.48,
+            37.17,
+            37.78,
+            37.18,
+            35.0,
+            34.2
           ],
           "q90": [
-            64.5,
-            63.14,
-            62.27,
-            65.89,
-            66.63,
-            65.72,
-            64.36
+            63.77,
+            62.76,
+            65.03,
+            64.79,
+            65.12,
+            62.74,
+            62.18
           ]
         },
         "no2": {
           "point": [
-            14.57,
-            16.13,
-            18.61,
-            21.18,
-            22.94,
-            19.31,
-            18.0
+            16.2,
+            17.7,
+            21.54,
+            24.04,
+            21.59,
+            19.58,
+            18.81
           ],
           "q10": [
-            1.89,
-            2.0,
-            3.71,
-            5.04,
-            5.75,
-            4.11,
-            3.14
+            3.24,
+            3.74,
+            5.8,
+            8.1,
+            6.36,
+            5.35,
+            3.87
           ],
           "q90": [
-            33.26,
-            37.19,
-            40.62,
-            44.44,
-            47.41,
-            42.2,
-            40.9
+            33.9,
+            37.25,
+            43.05,
+            46.14,
+            43.55,
+            40.88,
+            40.96
           ]
         },
         "so2": {
           "point": [
-            10.47,
-            10.6,
-            10.98,
-            11.36,
-            11.34,
-            11.16,
-            11.17
+            8.53,
+            8.95,
+            9.34,
+            9.45,
+            9.44,
+            9.38,
+            9.69
           ],
           "q10": [
-            6.78,
-            6.5,
-            6.56,
-            6.75,
-            6.48,
-            6.42,
-            6.36
+            5.58,
+            5.44,
+            5.37,
+            5.27,
+            5.04,
+            5.05,
+            5.21
           ],
           "q90": [
-            14.97,
-            15.44,
-            16.26,
-            16.86,
-            17.08,
-            16.83,
-            16.95
+            12.62,
+            13.64,
+            14.56,
+            14.93,
+            15.11,
+            15.1,
+            15.67
           ]
         },
         "co": {
           "point": [
+            0.41,
             0.45,
             0.45,
-            0.48,
-            0.48,
-            0.47,
-            0.46,
-            0.45
+            0.43,
+            0.43,
+            0.42,
+            0.44
           ],
           "q10": [
-            0.35,
-            0.34,
-            0.35,
-            0.35,
-            0.34,
-            0.34,
-            0.33
+            0.31,
+            0.33,
+            0.32,
+            0.31,
+            0.31,
+            0.3,
+            0.31
           ],
           "q90": [
-            0.62,
-            0.63,
-            0.67,
-            0.67,
-            0.66,
-            0.65,
-            0.65
+            0.57,
+            0.64,
+            0.64,
+            0.6,
+            0.61,
+            0.6,
+            0.64
           ]
         },
         "o3": {
           "point": [
-            73.52,
-            72.89,
-            70.39,
-            68.6,
-            66.54,
-            68.09,
-            69.51
+            68.9,
+            67.18,
+            66.13,
+            63.27,
+            64.18,
+            65.03,
+            67.2
           ],
           "q10": [
-            40.61,
-            38.81,
-            35.68,
-            33.59,
-            30.51,
-            31.74,
-            32.62
+            37.07,
+            34.04,
+            31.95,
+            29.21,
+            28.78,
+            29.75,
+            31.18
           ],
           "q90": [
-            106.71,
-            107.32,
-            105.76,
-            103.95,
-            103.41,
-            104.92,
-            106.82
+            103.66,
+            103.46,
+            103.16,
+            100.41,
+            102.19,
+            102.96,
+            105.36
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 74,
-          "predicted_category": "Satisfactory",
-          "dominant_pollutant": "O3",
-          "uncertainty_range": [
-            60,
-            141
-          ],
-          "change_from_latest": 0,
-          "direct_aqi_prediction": 94,
-          "predicted_pollutants": {
-            "pm2_5": 41.31,
-            "pm10": 52.51,
-            "no2": 14.57,
-            "so2": 10.47,
-            "co": 0.45,
-            "o3": 73.52
-          },
-          "cpcb_sub_indices": {
-            "pm2_5": 69,
-            "pm10": 53,
-            "no2": 18,
-            "so2": 13,
-            "co": 22,
-            "o3": 74
-          },
-          "is_cpcb_compliant": true
-        },
-        {
-          "day_index": 2,
           "target_date": "2026-12-13",
-          "predicted_aqi": 73,
+          "predicted_aqi": 69,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            61,
-            144
+            47,
+            130
           ],
-          "change_from_latest": -1,
-          "direct_aqi_prediction": 94,
+          "change_from_latest": 3,
+          "direct_aqi_prediction": 83,
           "predicted_pollutants": {
-            "pm2_5": 40.88,
-            "pm10": 49.54,
-            "no2": 16.13,
-            "so2": 10.6,
-            "co": 0.45,
-            "o3": 72.89
+            "pm2_5": 38.23,
+            "pm10": 51.55,
+            "no2": 16.2,
+            "so2": 8.53,
+            "co": 0.41,
+            "o3": 68.9
           },
           "cpcb_sub_indices": {
-            "pm2_5": 68,
-            "pm10": 50,
-            "no2": 20,
-            "so2": 13,
-            "co": 22,
-            "o3": 73
-          },
-          "is_cpcb_compliant": true
-        },
-        {
-          "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 70,
-          "predicted_category": "Satisfactory",
-          "dominant_pollutant": "O3",
-          "uncertainty_range": [
-            61,
-            146
-          ],
-          "change_from_latest": -4,
-          "direct_aqi_prediction": 95,
-          "predicted_pollutants": {
-            "pm2_5": 40.66,
-            "pm10": 47.91,
-            "no2": 18.61,
-            "so2": 10.98,
-            "co": 0.48,
-            "o3": 70.39
-          },
-          "cpcb_sub_indices": {
-            "pm2_5": 68,
-            "pm10": 48,
-            "no2": 23,
-            "so2": 14,
-            "co": 24,
-            "o3": 70
-          },
-          "is_cpcb_compliant": true
-        },
-        {
-          "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 73,
-          "predicted_category": "Satisfactory",
-          "dominant_pollutant": "PM2.5",
-          "uncertainty_range": [
-            61,
-            147
-          ],
-          "change_from_latest": -1,
-          "direct_aqi_prediction": 96,
-          "predicted_pollutants": {
-            "pm2_5": 43.76,
-            "pm10": 52.23,
-            "no2": 21.18,
-            "so2": 11.36,
-            "co": 0.48,
-            "o3": 68.6
-          },
-          "cpcb_sub_indices": {
-            "pm2_5": 73,
+            "pm2_5": 64,
             "pm10": 52,
-            "no2": 26,
-            "so2": 14,
-            "co": 24,
+            "no2": 20,
+            "so2": 11,
+            "co": 20,
             "o3": 69
           },
           "is_cpcb_compliant": true
         },
         {
-          "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 74,
+          "day_index": 2,
+          "target_date": "2026-12-14",
+          "predicted_aqi": 67,
           "predicted_category": "Satisfactory",
-          "dominant_pollutant": "PM2.5",
+          "dominant_pollutant": "O3",
           "uncertainty_range": [
-            61,
-            150
+            49,
+            136
           ],
-          "change_from_latest": 0,
-          "direct_aqi_prediction": 98,
+          "change_from_latest": 1,
+          "direct_aqi_prediction": 85,
           "predicted_pollutants": {
-            "pm2_5": 44.34,
-            "pm10": 52.87,
-            "no2": 22.94,
-            "so2": 11.34,
-            "co": 0.47,
-            "o3": 66.54
+            "pm2_5": 38.33,
+            "pm10": 49.46,
+            "no2": 17.7,
+            "so2": 8.95,
+            "co": 0.45,
+            "o3": 67.18
           },
           "cpcb_sub_indices": {
-            "pm2_5": 74,
-            "pm10": 53,
-            "no2": 29,
-            "so2": 14,
-            "co": 24,
+            "pm2_5": 64,
+            "pm10": 49,
+            "no2": 22,
+            "so2": 11,
+            "co": 22,
             "o3": 67
           },
           "is_cpcb_compliant": true
         },
         {
-          "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 73,
+          "day_index": 3,
+          "target_date": "2026-12-15",
+          "predicted_aqi": 68,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            60,
-            150
+            49,
+            140
           ],
-          "change_from_latest": -1,
-          "direct_aqi_prediction": 97,
+          "change_from_latest": 2,
+          "direct_aqi_prediction": 88,
           "predicted_pollutants": {
-            "pm2_5": 43.59,
-            "pm10": 51.99,
-            "no2": 19.31,
-            "so2": 11.16,
-            "co": 0.46,
-            "o3": 68.09
+            "pm2_5": 41.01,
+            "pm10": 51.44,
+            "no2": 21.54,
+            "so2": 9.34,
+            "co": 0.45,
+            "o3": 66.13
           },
           "cpcb_sub_indices": {
-            "pm2_5": 73,
+            "pm2_5": 68,
+            "pm10": 51,
+            "no2": 27,
+            "so2": 12,
+            "co": 22,
+            "o3": 66
+          },
+          "is_cpcb_compliant": true
+        },
+        {
+          "day_index": 4,
+          "target_date": "2026-12-16",
+          "predicted_aqi": 70,
+          "predicted_category": "Satisfactory",
+          "dominant_pollutant": "PM2.5",
+          "uncertainty_range": [
+            50,
+            141
+          ],
+          "change_from_latest": 4,
+          "direct_aqi_prediction": 89,
+          "predicted_pollutants": {
+            "pm2_5": 42.04,
+            "pm10": 51.68,
+            "no2": 24.04,
+            "so2": 9.45,
+            "co": 0.43,
+            "o3": 63.27
+          },
+          "cpcb_sub_indices": {
+            "pm2_5": 70,
             "pm10": 52,
+            "no2": 30,
+            "so2": 12,
+            "co": 22,
+            "o3": 63
+          },
+          "is_cpcb_compliant": true
+        },
+        {
+          "day_index": 5,
+          "target_date": "2026-12-17",
+          "predicted_aqi": 69,
+          "predicted_category": "Satisfactory",
+          "dominant_pollutant": "PM2.5",
+          "uncertainty_range": [
+            48,
+            141
+          ],
+          "change_from_latest": 3,
+          "direct_aqi_prediction": 88,
+          "predicted_pollutants": {
+            "pm2_5": 41.3,
+            "pm10": 51.5,
+            "no2": 21.59,
+            "so2": 9.44,
+            "co": 0.43,
+            "o3": 64.18
+          },
+          "cpcb_sub_indices": {
+            "pm2_5": 69,
+            "pm10": 52,
+            "no2": 27,
+            "so2": 12,
+            "co": 22,
+            "o3": 64
+          },
+          "is_cpcb_compliant": true
+        },
+        {
+          "day_index": 6,
+          "target_date": "2026-12-18",
+          "predicted_aqi": 65,
+          "predicted_category": "Satisfactory",
+          "dominant_pollutant": "O3",
+          "uncertainty_range": [
+            48,
+            141
+          ],
+          "change_from_latest": -1,
+          "direct_aqi_prediction": 88,
+          "predicted_pollutants": {
+            "pm2_5": 38.49,
+            "pm10": 49.27,
+            "no2": 19.58,
+            "so2": 9.38,
+            "co": 0.42,
+            "o3": 65.03
+          },
+          "cpcb_sub_indices": {
+            "pm2_5": 64,
+            "pm10": 49,
             "no2": 24,
-            "so2": 14,
-            "co": 23,
-            "o3": 68
+            "so2": 12,
+            "co": 21,
+            "o3": 65
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 71,
+          "target_date": "2026-12-19",
+          "predicted_aqi": 67,
           "predicted_category": "Satisfactory",
-          "dominant_pollutant": "PM2.5",
+          "dominant_pollutant": "O3",
           "uncertainty_range": [
-            59,
-            150
+            48,
+            143
           ],
-          "change_from_latest": -3,
-          "direct_aqi_prediction": 97,
+          "change_from_latest": 1,
+          "direct_aqi_prediction": 90,
           "predicted_pollutants": {
-            "pm2_5": 42.53,
-            "pm10": 50.34,
-            "no2": 18.0,
-            "so2": 11.17,
-            "co": 0.45,
-            "o3": 69.51
+            "pm2_5": 38.58,
+            "pm10": 48.59,
+            "no2": 18.81,
+            "so2": 9.69,
+            "co": 0.44,
+            "o3": 67.2
           },
           "cpcb_sub_indices": {
-            "pm2_5": 71,
-            "pm10": 50,
-            "no2": 22,
-            "so2": 14,
+            "pm2_5": 64,
+            "pm10": 49,
+            "no2": 24,
+            "so2": 12,
             "co": 22,
-            "o3": 70
+            "o3": 67
           },
           "is_cpcb_compliant": true
         }
@@ -3531,27 +3531,21 @@
         "trend_sentiment": "neutral",
         "predicted_dominant_pollutant": "O3",
         "highest_predicted_day": {
-          "date": "2026-12-12",
-          "aqi": 74,
-          "category": "Satisfactory"
-        },
-        "lowest_predicted_day": {
-          "date": "2026-12-14",
+          "date": "2026-12-16",
           "aqi": 70,
           "category": "Satisfactory"
         },
+        "lowest_predicted_day": {
+          "date": "2026-12-18",
+          "aqi": 65,
+          "category": "Satisfactory"
+        },
         "largest_pollutant_shift": {
-          "pollutant": "PM2.5",
-          "magnitude": 4.91
+          "pollutant": "PM10",
+          "magnitude": 3.05
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 80,
-          "category": "Satisfactory",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 98,
@@ -3626,7 +3620,13 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 74,
+          "aqi": 52,
+          "category": "Satisfactory",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 66,
           "category": "Satisfactory",
           "is_forecast": false
         }
@@ -3639,313 +3639,313 @@
     },
     "Pune": {
       "city": "Pune",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:52.209988Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:56.050488Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 181,
+      "latest_observed_aqi": 182,
       "latest_observed_category": "Moderate",
       "latest_observed_pollutants": {
-        "pm2_5": 55.4,
-        "pm10": 57.9,
-        "no2": 16.6,
-        "so2": 25.5,
-        "co": 0.66,
-        "o3": 155.0
+        "pm2_5": 61.0,
+        "pm10": 62.6,
+        "no2": 26.2,
+        "so2": 28.7,
+        "co": 0.54,
+        "o3": 156.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            47.82,
-            47.14,
-            46.6,
-            45.52,
-            45.79,
-            45.44,
-            45.31
+            56.86,
+            58.99,
+            55.83,
+            56.39,
+            54.43,
+            56.21,
+            55.82
           ],
           "q10": [
-            30.05,
-            28.19,
-            27.28,
-            26.06,
-            26.06,
-            25.75,
-            25.51
+            38.8,
+            39.21,
+            35.13,
+            35.41,
+            32.45,
+            33.64,
+            32.77
           ],
           "q90": [
-            64.97,
-            65.38,
-            65.45,
-            64.46,
-            65.35,
-            64.7,
-            64.74
+            77.14,
+            82.32,
+            80.28,
+            81.47,
+            80.63,
+            83.43,
+            83.62
           ]
         },
         "pm10": {
           "point": [
-            50.11,
-            49.66,
-            49.24,
-            48.04,
-            48.23,
-            48.01,
-            47.94
+            58.09,
+            60.42,
+            57.23,
+            57.25,
+            55.14,
+            57.14,
+            57.28
           ],
           "q10": [
-            31.25,
-            29.66,
-            28.95,
-            27.55,
-            27.47,
-            27.25,
-            27.13
+            39.85,
+            40.6,
+            36.45,
+            36.06,
+            33.21,
+            34.7,
+            34.23
           ],
           "q90": [
-            67.13,
-            67.63,
-            67.8,
-            66.75,
-            67.64,
-            67.14,
-            67.27
+            77.9,
+            83.04,
+            81.06,
+            81.58,
+            80.4,
+            83.14,
+            83.77
           ]
         },
         "no2": {
           "point": [
-            16.34,
-            18.18,
-            21.52,
-            22.69,
-            21.41,
-            20.12,
-            18.97
+            21.51,
+            23.36,
+            23.91,
+            22.6,
+            22.22,
+            21.67,
+            22.32
           ],
           "q10": [
-            4.61,
-            5.54,
-            8.05,
-            9.3,
-            7.6,
-            6.76,
-            5.56
+            8.98,
+            10.22,
+            10.55,
+            9.48,
+            8.83,
+            8.16,
+            8.71
           ],
           "q90": [
-            29.88,
-            32.5,
-            36.2,
-            37.18,
-            35.81,
-            34.24,
-            33.13
+            34.42,
+            36.93,
+            37.64,
+            36.26,
+            36.21,
+            35.65,
+            36.65
           ]
         },
         "so2": {
           "point": [
-            16.04,
-            14.87,
-            14.64,
-            14.77,
-            15.19,
-            15.03,
-            14.24
+            20.24,
+            18.29,
+            17.56,
+            17.28,
+            16.65,
+            16.17,
+            15.89
           ],
           "q10": [
-            10.38,
-            9.62,
-            9.34,
-            9.29,
-            9.23,
-            9.05,
-            8.36
+            12.27,
+            10.73,
+            9.79,
+            9.86,
+            9.19,
+            9.11,
+            8.81
           ],
           "q90": [
-            25.83,
-            24.58,
-            24.32,
-            24.48,
-            25.26,
-            24.78,
-            23.8
+            33.52,
+            32.1,
+            31.89,
+            31.44,
+            30.96,
+            29.77,
+            29.51
           ]
         },
         "co": {
           "point": [
+            0.56,
+            0.58,
+            0.57,
+            0.56,
             0.55,
-            0.56,
-            0.57,
-            0.57,
-            0.56,
             0.56,
             0.56
           ],
           "q10": [
-            0.38,
-            0.38,
             0.39,
+            0.4,
             0.39,
             0.38,
             0.37,
-            0.37
+            0.38,
+            0.38
           ],
           "q90": [
+            0.74,
+            0.76,
             0.75,
-            0.76,
-            0.77,
-            0.77,
-            0.77,
-            0.76,
-            0.77
+            0.74,
+            0.74,
+            0.75,
+            0.76
           ]
         },
         "o3": {
           "point": [
-            123.52,
-            111.47,
-            104.16,
-            101.68,
-            100.82,
-            96.67,
-            95.51
+            114.31,
+            105.49,
+            103.44,
+            101.55,
+            101.16,
+            98.34,
+            96.51
           ],
           "q10": [
-            83.17,
-            73.85,
-            68.56,
-            67.88,
-            66.77,
-            62.78,
-            60.62
+            80.33,
+            72.58,
+            69.99,
+            68.48,
+            66.59,
+            64.05,
+            62.18
           ],
           "q90": [
-            178.01,
-            168.16,
-            161.76,
-            159.66,
-            160.04,
-            154.96,
-            153.62
+            165.91,
+            158.47,
+            157.06,
+            155.22,
+            155.67,
+            151.42,
+            149.27
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 135,
+          "target_date": "2026-12-13",
+          "predicted_aqi": 121,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            96,
-            213
+            114,
+            239
           ],
-          "change_from_latest": -46,
-          "direct_aqi_prediction": 147,
+          "change_from_latest": -61,
+          "direct_aqi_prediction": 171,
           "predicted_pollutants": {
-            "pm2_5": 47.82,
-            "pm10": 50.11,
-            "no2": 16.34,
-            "so2": 16.04,
-            "co": 0.55,
-            "o3": 123.52
+            "pm2_5": 56.86,
+            "pm10": 58.09,
+            "no2": 21.51,
+            "so2": 20.24,
+            "co": 0.56,
+            "o3": 114.31
           },
           "cpcb_sub_indices": {
-            "pm2_5": 80,
-            "pm10": 50,
-            "no2": 20,
-            "so2": 20,
+            "pm2_5": 95,
+            "pm10": 58,
+            "no2": 27,
+            "so2": 25,
             "co": 28,
-            "o3": 135
+            "o3": 121
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 117,
+          "target_date": "2026-12-14",
+          "predicted_aqi": 108,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            84,
-            205
+            76,
+            209
           ],
-          "change_from_latest": -64,
-          "direct_aqi_prediction": 135,
+          "change_from_latest": -74,
+          "direct_aqi_prediction": 134,
           "predicted_pollutants": {
-            "pm2_5": 47.14,
-            "pm10": 49.66,
-            "no2": 18.18,
-            "so2": 14.87,
-            "co": 0.56,
-            "o3": 111.47
+            "pm2_5": 58.99,
+            "pm10": 60.42,
+            "no2": 23.36,
+            "so2": 18.29,
+            "co": 0.58,
+            "o3": 105.49
           },
           "cpcb_sub_indices": {
-            "pm2_5": 79,
-            "pm10": 50,
-            "no2": 23,
-            "so2": 19,
-            "co": 28,
-            "o3": 117
+            "pm2_5": 98,
+            "pm10": 60,
+            "no2": 29,
+            "so2": 23,
+            "co": 29,
+            "o3": 108
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 106,
+          "target_date": "2026-12-15",
+          "predicted_aqi": 105,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            75,
-            197
+            69,
+            207
           ],
-          "change_from_latest": -75,
-          "direct_aqi_prediction": 126,
+          "change_from_latest": -77,
+          "direct_aqi_prediction": 127,
           "predicted_pollutants": {
-            "pm2_5": 46.6,
-            "pm10": 49.24,
-            "no2": 21.52,
-            "so2": 14.64,
+            "pm2_5": 55.83,
+            "pm10": 57.23,
+            "no2": 23.91,
+            "so2": 17.56,
             "co": 0.57,
-            "o3": 104.16
+            "o3": 103.44
           },
           "cpcb_sub_indices": {
-            "pm2_5": 78,
-            "pm10": 49,
-            "no2": 27,
-            "so2": 18,
+            "pm2_5": 93,
+            "pm10": 57,
+            "no2": 30,
+            "so2": 22,
             "co": 28,
-            "o3": 106
+            "o3": 105
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
+          "target_date": "2026-12-16",
           "predicted_aqi": 102,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            76,
-            196
+            65,
+            205
           ],
-          "change_from_latest": -79,
-          "direct_aqi_prediction": 126,
+          "change_from_latest": -80,
+          "direct_aqi_prediction": 121,
           "predicted_pollutants": {
-            "pm2_5": 45.52,
-            "pm10": 48.04,
-            "no2": 22.69,
-            "so2": 14.77,
-            "co": 0.57,
-            "o3": 101.68
+            "pm2_5": 56.39,
+            "pm10": 57.25,
+            "no2": 22.6,
+            "so2": 17.28,
+            "co": 0.56,
+            "o3": 101.55
           },
           "cpcb_sub_indices": {
-            "pm2_5": 76,
-            "pm10": 48,
+            "pm2_5": 94,
+            "pm10": 57,
             "no2": 28,
-            "so2": 18,
+            "so2": 22,
             "co": 28,
             "o3": 102
           },
@@ -3953,91 +3953,91 @@
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 101,
+          "target_date": "2026-12-17",
+          "predicted_aqi": 102,
           "predicted_category": "Moderate",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            74,
-            196
+            53,
+            195
           ],
           "change_from_latest": -80,
-          "direct_aqi_prediction": 125,
+          "direct_aqi_prediction": 110,
           "predicted_pollutants": {
-            "pm2_5": 45.79,
-            "pm10": 48.23,
-            "no2": 21.41,
-            "so2": 15.19,
-            "co": 0.56,
-            "o3": 100.82
+            "pm2_5": 54.43,
+            "pm10": 55.14,
+            "no2": 22.22,
+            "so2": 16.65,
+            "co": 0.55,
+            "o3": 101.16
           },
           "cpcb_sub_indices": {
-            "pm2_5": 76,
-            "pm10": 48,
-            "no2": 27,
-            "so2": 19,
+            "pm2_5": 91,
+            "pm10": 55,
+            "no2": 28,
+            "so2": 21,
             "co": 28,
-            "o3": 101
+            "o3": 102
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 97,
+          "target_date": "2026-12-18",
+          "predicted_aqi": 98,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            70,
-            191
+            52,
+            193
           ],
           "change_from_latest": -84,
-          "direct_aqi_prediction": 120,
+          "direct_aqi_prediction": 109,
           "predicted_pollutants": {
-            "pm2_5": 45.44,
-            "pm10": 48.01,
-            "no2": 20.12,
-            "so2": 15.03,
+            "pm2_5": 56.21,
+            "pm10": 57.14,
+            "no2": 21.67,
+            "so2": 16.17,
             "co": 0.56,
-            "o3": 96.67
+            "o3": 98.34
           },
           "cpcb_sub_indices": {
-            "pm2_5": 76,
-            "pm10": 48,
-            "no2": 25,
-            "so2": 19,
+            "pm2_5": 94,
+            "pm10": 57,
+            "no2": 27,
+            "so2": 20,
             "co": 28,
-            "o3": 97
+            "o3": 98
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 96,
+          "target_date": "2026-12-19",
+          "predicted_aqi": 97,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "O3",
           "uncertainty_range": [
-            69,
+            44,
             191
           ],
           "change_from_latest": -85,
-          "direct_aqi_prediction": 120,
+          "direct_aqi_prediction": 105,
           "predicted_pollutants": {
-            "pm2_5": 45.31,
-            "pm10": 47.94,
-            "no2": 18.97,
-            "so2": 14.24,
+            "pm2_5": 55.82,
+            "pm10": 57.28,
+            "no2": 22.32,
+            "so2": 15.89,
             "co": 0.56,
-            "o3": 95.51
+            "o3": 96.51
           },
           "cpcb_sub_indices": {
-            "pm2_5": 76,
-            "pm10": 48,
-            "no2": 24,
-            "so2": 18,
+            "pm2_5": 93,
+            "pm10": 57,
+            "no2": 28,
+            "so2": 20,
             "co": 28,
-            "o3": 96
+            "o3": 97
           },
           "is_cpcb_compliant": true
         }
@@ -4047,27 +4047,21 @@
         "trend_sentiment": "positive",
         "predicted_dominant_pollutant": "O3",
         "highest_predicted_day": {
-          "date": "2026-12-12",
-          "aqi": 135,
+          "date": "2026-12-13",
+          "aqi": 121,
           "category": "Moderate"
         },
         "lowest_predicted_day": {
-          "date": "2026-12-18",
-          "aqi": 96,
+          "date": "2026-12-19",
+          "aqi": 97,
           "category": "Satisfactory"
         },
         "largest_pollutant_shift": {
           "pollutant": "O3",
-          "magnitude": 31.48
+          "magnitude": 41.69
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 72,
-          "category": "Satisfactory",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 107,
@@ -4142,7 +4136,13 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 181,
+          "aqi": 238,
+          "category": "Poor",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 182,
           "category": "Moderate",
           "is_forecast": false
         }
@@ -4155,435 +4155,429 @@
     },
     "Jaipur": {
       "city": "Jaipur",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:54.145075Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:56.959775Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 99,
+      "latest_observed_aqi": 68,
       "latest_observed_category": "Satisfactory",
       "latest_observed_pollutants": {
-        "pm2_5": 59.1,
-        "pm10": 79.6,
-        "no2": 14.6,
-        "so2": 18.7,
-        "co": 0.57,
-        "o3": 99.0
+        "pm2_5": 40.7,
+        "pm10": 53.0,
+        "no2": 17.9,
+        "so2": 10.7,
+        "co": 0.41,
+        "o3": 68.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            54.0,
-            54.27,
-            56.81,
-            60.49,
-            56.5,
-            53.69,
-            52.88
+            50.32,
+            51.72,
+            54.8,
+            52.87,
+            49.39,
+            48.43,
+            46.57
           ],
           "q10": [
-            33.95,
-            30.6,
-            29.55,
-            31.58,
-            27.87,
-            27.46,
-            27.86
+            32.14,
+            29.17,
+            28.92,
+            27.97,
+            24.57,
+            24.39,
+            22.4
           ],
           "q90": [
-            85.49,
-            90.91,
-            98.76,
-            102.75,
-            100.14,
-            95.36,
-            94.57
+            79.25,
+            87.62,
+            97.25,
+            93.31,
+            90.57,
+            89.01,
+            87.64
           ]
         },
         "pm10": {
           "point": [
-            64.22,
-            63.7,
-            64.99,
-            67.12,
-            64.49,
-            61.46,
-            61.54
+            58.78,
+            60.72,
+            63.94,
+            62.45,
+            59.98,
+            59.42,
+            58.03
           ],
           "q10": [
-            38.43,
-            36.01,
-            35.09,
-            36.14,
-            33.61,
-            32.56,
-            32.87
+            37.28,
+            35.54,
+            35.86,
+            34.5,
+            31.9,
+            31.67,
+            29.74
           ],
           "q90": [
-            104.41,
-            107.69,
-            112.62,
-            114.58,
-            113.18,
-            108.59,
-            108.82
+            92.63,
+            100.65,
+            109.63,
+            106.83,
+            105.69,
+            105.26,
+            104.59
           ]
         },
         "no2": {
           "point": [
-            15.55,
-            16.5,
-            17.34,
-            17.7,
-            16.99,
-            17.08,
-            17.31
+            16.04,
+            16.11,
+            16.75,
+            15.99,
+            16.42,
+            16.28,
+            16.25
           ],
           "q10": [
-            4.19,
-            4.4,
-            4.51,
-            4.46,
-            3.37,
-            3.43,
-            3.1
+            5.06,
+            4.26,
+            4.07,
+            3.04,
+            3.18,
+            3.04,
+            2.48
           ],
           "q90": [
-            32.41,
-            35.45,
-            37.38,
-            38.15,
-            38.03,
-            38.25,
-            38.97
+            31.87,
+            33.75,
+            35.88,
+            35.4,
+            36.74,
+            36.63,
+            37.24
           ]
         },
         "so2": {
           "point": [
-            16.86,
-            16.72,
-            16.8,
-            17.25,
-            16.23,
-            16.11,
-            16.25
+            13.36,
+            13.82,
+            14.53,
+            13.95,
+            13.89,
+            13.97,
+            14.36
           ],
           "q10": [
-            12.4,
-            12.0,
-            11.63,
-            11.89,
-            10.67,
-            10.91,
-            10.87
+            9.6,
+            9.42,
+            9.24,
+            8.89,
+            8.6,
+            8.69,
+            8.63
           ],
           "q90": [
-            23.44,
-            23.79,
-            24.43,
-            25.35,
-            24.56,
-            24.42,
-            24.89
+            19.26,
+            20.49,
+            22.17,
+            21.31,
+            21.71,
+            22.0,
+            23.04
           ]
         },
         "co": {
           "point": [
-            0.55,
-            0.55,
-            0.56,
-            0.57,
-            0.56,
-            0.56,
-            0.55
+            0.48,
+            0.5,
+            0.52,
+            0.5,
+            0.51,
+            0.51,
+            0.51
           ],
           "q10": [
-            0.36,
-            0.35,
-            0.35,
-            0.35,
-            0.33,
-            0.34,
-            0.33
+            0.32,
+            0.31,
+            0.31,
+            0.3,
+            0.31,
+            0.31,
+            0.3
           ],
           "q90": [
+            0.76,
+            0.8,
+            0.85,
+            0.84,
             0.86,
-            0.88,
-            0.9,
-            0.93,
-            0.93,
-            0.94,
-            0.93
+            0.86,
+            0.87
           ]
         },
         "o3": {
           "point": [
-            81.94,
-            79.52,
-            77.84,
-            78.06,
-            78.75,
-            77.83,
-            77.63
+            73.78,
+            74.18,
+            74.59,
+            74.49,
+            74.01,
+            73.94,
+            74.57
           ],
           "q10": [
-            48.05,
-            45.57,
-            43.64,
-            43.75,
-            43.64,
-            42.56,
-            42.02
+            45.39,
+            45.45,
+            45.15,
+            45.24,
+            44.01,
+            43.77,
+            43.92
           ],
           "q90": [
-            123.49,
-            122.08,
-            120.95,
-            121.23,
-            122.82,
-            121.65,
-            121.91
+            111.79,
+            114.06,
+            115.34,
+            114.94,
+            114.66,
+            114.93,
+            116.15
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 90,
+          "target_date": "2026-12-13",
+          "predicted_aqi": 84,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            55,
-            193
+            53,
+            188
           ],
-          "change_from_latest": -9,
-          "direct_aqi_prediction": 118,
+          "change_from_latest": 16,
+          "direct_aqi_prediction": 109,
           "predicted_pollutants": {
-            "pm2_5": 54.0,
-            "pm10": 64.22,
-            "no2": 15.55,
-            "so2": 16.86,
-            "co": 0.55,
-            "o3": 81.94
+            "pm2_5": 50.32,
+            "pm10": 58.78,
+            "no2": 16.04,
+            "so2": 13.36,
+            "co": 0.48,
+            "o3": 73.78
           },
           "cpcb_sub_indices": {
-            "pm2_5": 90,
-            "pm10": 64,
-            "no2": 19,
-            "so2": 21,
-            "co": 28,
-            "o3": 82
+            "pm2_5": 84,
+            "pm10": 59,
+            "no2": 20,
+            "so2": 17,
+            "co": 24,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 90,
+          "target_date": "2026-12-14",
+          "predicted_aqi": 86,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            56,
-            213
+            51,
+            210
           ],
-          "change_from_latest": -9,
-          "direct_aqi_prediction": 127,
+          "change_from_latest": 18,
+          "direct_aqi_prediction": 118,
           "predicted_pollutants": {
-            "pm2_5": 54.27,
-            "pm10": 63.7,
-            "no2": 16.5,
-            "so2": 16.72,
-            "co": 0.55,
-            "o3": 79.52
+            "pm2_5": 51.72,
+            "pm10": 60.72,
+            "no2": 16.11,
+            "so2": 13.82,
+            "co": 0.5,
+            "o3": 74.18
           },
           "cpcb_sub_indices": {
-            "pm2_5": 90,
-            "pm10": 64,
-            "no2": 21,
-            "so2": 21,
-            "co": 28,
-            "o3": 80
+            "pm2_5": 86,
+            "pm10": 61,
+            "no2": 20,
+            "so2": 17,
+            "co": 25,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 95,
+          "target_date": "2026-12-15",
+          "predicted_aqi": 91,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            57,
-            231
+            49,
+            226
           ],
-          "change_from_latest": -4,
-          "direct_aqi_prediction": 136,
+          "change_from_latest": 23,
+          "direct_aqi_prediction": 124,
           "predicted_pollutants": {
-            "pm2_5": 56.81,
-            "pm10": 64.99,
-            "no2": 17.34,
-            "so2": 16.8,
-            "co": 0.56,
-            "o3": 77.84
+            "pm2_5": 54.8,
+            "pm10": 63.94,
+            "no2": 16.75,
+            "so2": 14.53,
+            "co": 0.52,
+            "o3": 74.59
           },
           "cpcb_sub_indices": {
-            "pm2_5": 95,
-            "pm10": 65,
-            "no2": 22,
-            "so2": 21,
-            "co": 28,
-            "o3": 78
+            "pm2_5": 91,
+            "pm10": 64,
+            "no2": 21,
+            "so2": 18,
+            "co": 26,
+            "o3": 75
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 102,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-16",
+          "predicted_aqi": 88,
+          "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            57,
-            237
+            46,
+            217
           ],
-          "change_from_latest": 3,
-          "direct_aqi_prediction": 140,
+          "change_from_latest": 20,
+          "direct_aqi_prediction": 120,
           "predicted_pollutants": {
-            "pm2_5": 60.49,
-            "pm10": 67.12,
-            "no2": 17.7,
-            "so2": 17.25,
-            "co": 0.57,
-            "o3": 78.06
+            "pm2_5": 52.87,
+            "pm10": 62.45,
+            "no2": 15.99,
+            "so2": 13.95,
+            "co": 0.5,
+            "o3": 74.49
           },
           "cpcb_sub_indices": {
-            "pm2_5": 102,
-            "pm10": 67,
-            "no2": 22,
-            "so2": 22,
-            "co": 28,
-            "o3": 78
+            "pm2_5": 88,
+            "pm10": 62,
+            "no2": 20,
+            "so2": 17,
+            "co": 25,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 94,
+          "target_date": "2026-12-17",
+          "predicted_aqi": 82,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            47,
-            230
+            39,
+            212
           ],
-          "change_from_latest": -5,
-          "direct_aqi_prediction": 131,
+          "change_from_latest": 14,
+          "direct_aqi_prediction": 115,
           "predicted_pollutants": {
-            "pm2_5": 56.5,
-            "pm10": 64.49,
-            "no2": 16.99,
-            "so2": 16.23,
-            "co": 0.56,
-            "o3": 78.75
+            "pm2_5": 49.39,
+            "pm10": 59.98,
+            "no2": 16.42,
+            "so2": 13.89,
+            "co": 0.51,
+            "o3": 74.01
           },
           "cpcb_sub_indices": {
-            "pm2_5": 94,
-            "pm10": 64,
+            "pm2_5": 82,
+            "pm10": 60,
             "no2": 21,
-            "so2": 20,
-            "co": 28,
-            "o3": 79
+            "so2": 17,
+            "co": 26,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 89,
+          "target_date": "2026-12-18",
+          "predicted_aqi": 81,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            48,
-            223
+            39,
+            210
           ],
-          "change_from_latest": -10,
-          "direct_aqi_prediction": 127,
+          "change_from_latest": 13,
+          "direct_aqi_prediction": 113,
           "predicted_pollutants": {
-            "pm2_5": 53.69,
-            "pm10": 61.46,
-            "no2": 17.08,
-            "so2": 16.11,
-            "co": 0.56,
-            "o3": 77.83
+            "pm2_5": 48.43,
+            "pm10": 59.42,
+            "no2": 16.28,
+            "so2": 13.97,
+            "co": 0.51,
+            "o3": 73.94
           },
           "cpcb_sub_indices": {
-            "pm2_5": 89,
-            "pm10": 61,
-            "no2": 21,
-            "so2": 20,
-            "co": 28,
-            "o3": 78
+            "pm2_5": 81,
+            "pm10": 59,
+            "no2": 20,
+            "so2": 17,
+            "co": 26,
+            "o3": 74
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 88,
+          "target_date": "2026-12-19",
+          "predicted_aqi": 78,
           "predicted_category": "Satisfactory",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            43,
-            220
+            37,
+            214
           ],
-          "change_from_latest": -11,
-          "direct_aqi_prediction": 122,
+          "change_from_latest": 10,
+          "direct_aqi_prediction": 113,
           "predicted_pollutants": {
-            "pm2_5": 52.88,
-            "pm10": 61.54,
-            "no2": 17.31,
-            "so2": 16.25,
-            "co": 0.55,
-            "o3": 77.63
+            "pm2_5": 46.57,
+            "pm10": 58.03,
+            "no2": 16.25,
+            "so2": 14.36,
+            "co": 0.51,
+            "o3": 74.57
           },
           "cpcb_sub_indices": {
-            "pm2_5": 88,
-            "pm10": 62,
-            "no2": 22,
-            "so2": 20,
-            "co": 28,
-            "o3": 78
+            "pm2_5": 78,
+            "pm10": 58,
+            "no2": 20,
+            "so2": 18,
+            "co": 26,
+            "o3": 75
           },
           "is_cpcb_compliant": true
         }
       ],
       "insights": {
-        "trend_direction": "Relatively Stable Air Quality",
-        "trend_sentiment": "neutral",
+        "trend_direction": "Modest Increase in AQI",
+        "trend_sentiment": "negative",
         "predicted_dominant_pollutant": "PM2.5",
         "highest_predicted_day": {
           "date": "2026-12-15",
-          "aqi": 102,
-          "category": "Moderate"
+          "aqi": 91,
+          "category": "Satisfactory"
         },
         "lowest_predicted_day": {
-          "date": "2026-12-18",
-          "aqi": 88,
+          "date": "2026-12-19",
+          "aqi": 78,
           "category": "Satisfactory"
         },
         "largest_pollutant_shift": {
-          "pollutant": "O3",
-          "magnitude": 17.06
+          "pollutant": "PM2.5",
+          "magnitude": 9.62
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 135,
-          "category": "Moderate",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 248,
@@ -4658,7 +4652,13 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 99,
+          "aqi": 130,
+          "category": "Moderate",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 68,
           "category": "Satisfactory",
           "is_forecast": false
         }
@@ -4671,435 +4671,429 @@
     },
     "Lucknow": {
       "city": "Lucknow",
-      "latest_observation_date": "2026-12-11",
-      "forecast_generation_time": "2026-12-11T21:45:56.342618Z",
+      "latest_observation_date": "2026-12-12",
+      "forecast_generation_time": "2026-12-12T20:27:57.904457Z",
       "model_name": "Google TimesFM 2.5 (200M Foundation Model)",
       "model_version": "2.5-200m-pytorch",
       "input_source": "supabase_recent_atmospheric",
-      "latest_observed_aqi": 225,
+      "latest_observed_aqi": 263,
       "latest_observed_category": "Poor",
       "latest_observed_pollutants": {
-        "pm2_5": 97.6,
-        "pm10": 105.5,
-        "no2": 12.4,
-        "so2": 33.6,
-        "co": 0.75,
-        "o3": 149.0
+        "pm2_5": 109.0,
+        "pm10": 115.5,
+        "no2": 18.0,
+        "so2": 21.8,
+        "co": 0.89,
+        "o3": 85.0
       },
       "predicted_pollutants_timeline": {
         "pm2_5": {
           "point": [
-            86.27,
-            89.2,
-            89.29,
-            86.12,
-            91.16,
-            100.22,
-            106.55
+            99.75,
+            95.29,
+            90.15,
+            92.48,
+            98.73,
+            98.79,
+            101.83
           ],
           "q10": [
-            36.68,
-            32.59,
-            26.86,
-            22.26,
-            22.24,
-            30.34,
-            33.35
+            55.99,
+            41.28,
+            30.49,
+            30.39,
+            30.85,
+            30.59,
+            31.91
           ],
           "q90": [
-            142.78,
-            150.29,
-            154.72,
-            152.78,
-            161.36,
-            172.14,
-            179.57
+            145.63,
+            147.41,
+            147.56,
+            153.43,
+            163.5,
+            164.1,
+            168.98
           ]
         },
         "pm10": {
           "point": [
-            92.3,
-            95.43,
-            96.93,
-            94.49,
-            104.98,
-            115.46,
-            119.46
+            103.2,
+            100.34,
+            93.53,
+            97.71,
+            103.3,
+            107.04,
+            108.83
           ],
           "q10": [
-            42.92,
-            37.74,
-            32.78,
-            29.23,
-            34.28,
-            43.89,
-            45.04
+            54.88,
+            41.79,
+            28.95,
+            30.89,
+            30.55,
+            33.75,
+            34.1
           ],
           "q90": [
-            148.19,
-            156.22,
-            161.81,
-            160.95,
-            174.64,
-            186.42,
-            191.21
+            154.2,
+            157.16,
+            155.4,
+            163.16,
+            172.6,
+            176.82,
+            179.93
           ]
         },
         "no2": {
           "point": [
-            13.15,
-            13.57,
-            13.84,
-            13.84,
-            13.6,
-            14.34,
-            14.69
+            15.21,
+            14.76,
+            14.76,
+            15.05,
+            16.0,
+            15.79,
+            15.12
           ],
           "q10": [
-            3.15,
-            2.56,
-            2.15,
-            1.55,
-            0.74,
-            1.48,
-            1.28
+            4.67,
+            3.73,
+            3.01,
+            2.66,
+            2.79,
+            2.78,
+            1.97
           ],
           "q90": [
-            28.11,
-            30.78,
-            32.23,
-            32.87,
-            33.66,
-            34.91,
-            35.83
+            30.96,
+            31.7,
+            33.19,
+            34.38,
+            36.9,
+            36.44,
+            36.78
           ]
         },
         "so2": {
           "point": [
-            26.84,
-            26.32,
-            25.38,
-            24.55,
-            24.52,
-            24.71,
-            24.74
+            23.56,
+            23.29,
+            22.36,
+            22.7,
+            23.42,
+            23.46,
+            24.68
           ],
           "q10": [
-            16.6,
-            15.27,
-            13.88,
-            12.98,
-            12.43,
-            12.64,
-            12.48
+            15.39,
+            14.18,
+            12.75,
+            12.7,
+            12.51,
+            12.38,
+            13.1
           ],
           "q90": [
-            38.3,
-            39.01,
-            38.69,
-            38.42,
-            38.69,
-            39.28,
-            39.7
+            33.37,
+            33.78,
+            33.37,
+            34.12,
+            35.49,
+            35.63,
+            37.31
           ]
         },
         "co": {
           "point": [
-            0.63,
-            0.61,
-            0.6,
-            0.6,
-            0.61,
-            0.62,
-            0.64
+            0.67,
+            0.66,
+            0.65,
+            0.65,
+            0.66,
+            0.69,
+            0.7
           ],
           "q10": [
+            0.42,
+            0.4,
+            0.38,
+            0.38,
+            0.38,
             0.39,
-            0.37,
-            0.36,
-            0.35,
-            0.34,
-            0.36,
-            0.37
+            0.4
           ],
           "q90": [
-            0.99,
-            0.98,
-            0.99,
-            1.0,
-            1.01,
-            1.03,
-            1.06
+            1.04,
+            1.04,
+            1.04,
+            1.04,
+            1.07,
+            1.1,
+            1.11
           ]
         },
         "o3": {
           "point": [
-            100.64,
-            91.59,
-            87.62,
-            88.84,
-            86.99,
-            84.32,
-            84.61
+            77.43,
+            78.2,
+            78.88,
+            77.24,
+            75.8,
+            77.08,
+            77.98
           ],
           "q10": [
-            56.41,
-            48.79,
-            45.24,
-            46.83,
-            44.31,
-            42.05,
-            42.24
+            45.29,
+            44.87,
+            44.28,
+            43.28,
+            41.43,
+            42.28,
+            42.38
           ],
           "q90": [
-            163.97,
-            157.23,
-            153.29,
-            155.2,
-            153.95,
-            150.51,
-            150.72
+            123.52,
+            128.14,
+            130.59,
+            128.55,
+            127.76,
+            129.7,
+            131.3
           ]
         }
       },
       "daily_forecasts": [
         {
           "day_index": 1,
-          "target_date": "2026-12-12",
-          "predicted_aqi": 188,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-13",
+          "predicted_aqi": 232,
+          "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            165,
-            305
+            205,
+            310
           ],
-          "change_from_latest": -37,
-          "direct_aqi_prediction": 246,
+          "change_from_latest": -31,
+          "direct_aqi_prediction": 273,
           "predicted_pollutants": {
-            "pm2_5": 86.27,
-            "pm10": 92.3,
-            "no2": 13.15,
-            "so2": 26.84,
-            "co": 0.63,
-            "o3": 100.64
+            "pm2_5": 99.75,
+            "pm10": 103.2,
+            "no2": 15.21,
+            "so2": 23.56,
+            "co": 0.67,
+            "o3": 77.43
           },
           "cpcb_sub_indices": {
-            "pm2_5": 188,
-            "pm10": 92,
-            "no2": 16,
-            "so2": 34,
-            "co": 32,
-            "o3": 101
+            "pm2_5": 232,
+            "pm10": 102,
+            "no2": 19,
+            "so2": 29,
+            "co": 34,
+            "o3": 77
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 2,
-          "target_date": "2026-12-13",
-          "predicted_aqi": 197,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-14",
+          "predicted_aqi": 218,
+          "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            154,
-            322
+            179,
+            318
           ],
-          "change_from_latest": -28,
-          "direct_aqi_prediction": 253,
+          "change_from_latest": -45,
+          "direct_aqi_prediction": 270,
           "predicted_pollutants": {
-            "pm2_5": 89.2,
-            "pm10": 95.43,
-            "no2": 13.57,
-            "so2": 26.32,
-            "co": 0.61,
-            "o3": 91.59
+            "pm2_5": 95.29,
+            "pm10": 100.34,
+            "no2": 14.76,
+            "so2": 23.29,
+            "co": 0.66,
+            "o3": 78.2
           },
           "cpcb_sub_indices": {
-            "pm2_5": 197,
-            "pm10": 95,
-            "no2": 17,
-            "so2": 33,
-            "co": 30,
-            "o3": 92
+            "pm2_5": 218,
+            "pm10": 100,
+            "no2": 18,
+            "so2": 29,
+            "co": 33,
+            "o3": 78
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 3,
-          "target_date": "2026-12-14",
-          "predicted_aqi": 198,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-15",
+          "predicted_aqi": 201,
+          "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            134,
-            331
+            139,
+            314
           ],
-          "change_from_latest": -27,
+          "change_from_latest": -62,
           "direct_aqi_prediction": 250,
           "predicted_pollutants": {
-            "pm2_5": 89.29,
-            "pm10": 96.93,
-            "no2": 13.84,
-            "so2": 25.38,
-            "co": 0.6,
-            "o3": 87.62
+            "pm2_5": 90.15,
+            "pm10": 93.53,
+            "no2": 14.76,
+            "so2": 22.36,
+            "co": 0.65,
+            "o3": 78.88
           },
           "cpcb_sub_indices": {
-            "pm2_5": 198,
-            "pm10": 97,
-            "no2": 17,
-            "so2": 32,
-            "co": 30,
-            "o3": 88
+            "pm2_5": 201,
+            "pm10": 94,
+            "no2": 18,
+            "so2": 28,
+            "co": 32,
+            "o3": 79
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 4,
-          "target_date": "2026-12-15",
-          "predicted_aqi": 187,
-          "predicted_category": "Moderate",
+          "target_date": "2026-12-16",
+          "predicted_aqi": 208,
+          "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            108,
-            326
+            126,
+            318
           ],
-          "change_from_latest": -38,
-          "direct_aqi_prediction": 239,
+          "change_from_latest": -55,
+          "direct_aqi_prediction": 247,
           "predicted_pollutants": {
-            "pm2_5": 86.12,
-            "pm10": 94.49,
-            "no2": 13.84,
-            "so2": 24.55,
-            "co": 0.6,
-            "o3": 88.84
+            "pm2_5": 92.48,
+            "pm10": 97.71,
+            "no2": 15.05,
+            "so2": 22.7,
+            "co": 0.65,
+            "o3": 77.24
           },
           "cpcb_sub_indices": {
-            "pm2_5": 187,
-            "pm10": 94,
-            "no2": 17,
-            "so2": 31,
-            "co": 30,
-            "o3": 89
+            "pm2_5": 208,
+            "pm10": 98,
+            "no2": 19,
+            "so2": 28,
+            "co": 32,
+            "o3": 77
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 5,
-          "target_date": "2026-12-16",
-          "predicted_aqi": 204,
+          "target_date": "2026-12-17",
+          "predicted_aqi": 229,
           "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            90,
+            125,
             332
           ],
-          "change_from_latest": -21,
-          "direct_aqi_prediction": 234,
+          "change_from_latest": -34,
+          "direct_aqi_prediction": 256,
           "predicted_pollutants": {
-            "pm2_5": 91.16,
-            "pm10": 104.98,
-            "no2": 13.6,
-            "so2": 24.52,
-            "co": 0.61,
-            "o3": 86.99
+            "pm2_5": 98.73,
+            "pm10": 103.3,
+            "no2": 16.0,
+            "so2": 23.42,
+            "co": 0.66,
+            "o3": 75.8
           },
           "cpcb_sub_indices": {
-            "pm2_5": 204,
-            "pm10": 103,
-            "no2": 17,
-            "so2": 31,
-            "co": 30,
-            "o3": 87
+            "pm2_5": 229,
+            "pm10": 102,
+            "no2": 20,
+            "so2": 29,
+            "co": 33,
+            "o3": 76
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 6,
-          "target_date": "2026-12-17",
-          "predicted_aqi": 234,
+          "target_date": "2026-12-18",
+          "predicted_aqi": 229,
           "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            107,
-            344
+            123,
+            332
           ],
-          "change_from_latest": 9,
-          "direct_aqi_prediction": 250,
+          "change_from_latest": -34,
+          "direct_aqi_prediction": 257,
           "predicted_pollutants": {
-            "pm2_5": 100.22,
-            "pm10": 115.46,
-            "no2": 14.34,
-            "so2": 24.71,
-            "co": 0.62,
-            "o3": 84.32
+            "pm2_5": 98.79,
+            "pm10": 107.04,
+            "no2": 15.79,
+            "so2": 23.46,
+            "co": 0.69,
+            "o3": 77.08
           },
           "cpcb_sub_indices": {
-            "pm2_5": 234,
-            "pm10": 110,
-            "no2": 18,
-            "so2": 31,
-            "co": 31,
-            "o3": 84
+            "pm2_5": 229,
+            "pm10": 105,
+            "no2": 20,
+            "so2": 29,
+            "co": 34,
+            "o3": 77
           },
           "is_cpcb_compliant": true
         },
         {
           "day_index": 7,
-          "target_date": "2026-12-18",
-          "predicted_aqi": 255,
+          "target_date": "2026-12-19",
+          "predicted_aqi": 239,
           "predicted_category": "Poor",
           "dominant_pollutant": "PM2.5",
           "uncertainty_range": [
-            120,
-            352
+            141,
+            348
           ],
-          "change_from_latest": 30,
-          "direct_aqi_prediction": 264,
+          "change_from_latest": -24,
+          "direct_aqi_prediction": 276,
           "predicted_pollutants": {
-            "pm2_5": 106.55,
-            "pm10": 119.46,
-            "no2": 14.69,
-            "so2": 24.74,
-            "co": 0.64,
-            "o3": 84.61
+            "pm2_5": 101.83,
+            "pm10": 108.83,
+            "no2": 15.12,
+            "so2": 24.68,
+            "co": 0.7,
+            "o3": 77.98
           },
           "cpcb_sub_indices": {
-            "pm2_5": 255,
-            "pm10": 113,
-            "no2": 18,
+            "pm2_5": 239,
+            "pm10": 106,
+            "no2": 19,
             "so2": 31,
-            "co": 32,
-            "o3": 85
+            "co": 35,
+            "o3": 78
           },
           "is_cpcb_compliant": true
         }
       ],
       "insights": {
-        "trend_direction": "Noticeable Improvement Expected",
+        "trend_direction": "Modest Improvement Expected",
         "trend_sentiment": "positive",
         "predicted_dominant_pollutant": "PM2.5",
         "highest_predicted_day": {
-          "date": "2026-12-18",
-          "aqi": 255,
+          "date": "2026-12-19",
+          "aqi": 239,
           "category": "Poor"
         },
         "lowest_predicted_day": {
           "date": "2026-12-15",
-          "aqi": 187,
-          "category": "Moderate"
+          "aqi": 201,
+          "category": "Poor"
         },
         "largest_pollutant_shift": {
-          "pollutant": "O3",
-          "magnitude": 48.36
+          "pollutant": "PM10",
+          "magnitude": 12.3
         }
       },
       "chart_history": [
-        {
-          "date": "2026-11-28",
-          "aqi": 361,
-          "category": "Very Poor",
-          "is_forecast": false
-        },
         {
           "date": "2026-11-29",
           "aqi": 358,
@@ -5174,7 +5168,13 @@
         },
         {
           "date": "2026-12-11",
-          "aqi": 225,
+          "aqi": 266,
+          "category": "Poor",
+          "is_forecast": false
+        },
+        {
+          "date": "2026-12-12",
+          "aqi": 263,
           "category": "Poor",
           "is_forecast": false
         }
